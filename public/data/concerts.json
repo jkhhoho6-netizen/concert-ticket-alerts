@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-11-30T04:08:43.741Z",
+  "updatedAt": "2026-11-30T16:07:09.012Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 13,
-      "checkedAt": "2026-11-30T04:08:43.741Z"
+      "checkedAt": "2026-11-30T16:07:09.012Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 41,
-      "checkedAt": "2026-11-30T04:08:43.741Z"
+      "checkedAt": "2026-11-30T04:08:43.741Z",
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
@@ -59,33 +60,6 @@
       "firstSeen": "2026-11-26T05:25:03.507Z"
     },
     {
-      "id": "melon:13301",
-      "source": "melon",
-      "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13301",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261113172345c4a140bc-50a5-4a45-a133-be915dbd68da.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매",
-          "at": "2026-11-30T18:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-11-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-16T18:24:35.302Z"
-    },
-    {
       "id": "melon:13416",
       "source": "melon",
       "title": "YVES TOUR 2026 THE HOMECOMING",
@@ -106,65 +80,6 @@
         }
       ],
       "firstSeen": "2026-11-30T04:08:43.741Z"
-    },
-    {
-      "id": "nol:16026",
-      "source": "nol",
-      "title": "2027 라포엠 단독콘서트 〈LA POEM SYMPHONY〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/P0004954",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/P0/P0004954_p.gif",
-      "venue": "세종문화회관 대극장",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-02 ~ 2027-01-03",
-      "exclusive": false,
-      "cast": "라포엠",
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-11-30T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-03T17:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-24T10:22:31.086Z"
-    },
-    {
-      "id": "melon:13400",
-      "source": "melon",
-      "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL 회차 추가",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261126134512dbee3928-cc17-4f4f-865a-e5f7ec0b13b9.jpg/melon/resize/160x225/strip/true",
-      "venue": "고려대학교 화정체육관",
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매 1차",
-          "at": "2026-11-30T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "선예매 2차",
-          "at": "2026-12-02T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-26T05:25:03.507Z"
     },
     {
       "id": "melon:13403",
@@ -189,33 +104,6 @@
       "firstSeen": "2026-11-26T15:43:37.684Z"
     },
     {
-      "id": "nol:15945",
-      "source": "nol",
-      "title": "2027 SUPER JUNIOR-D＆E CONCERT",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016656",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016656_p.gif",
-      "venue": "네이버 아레나 앳 인스파이어",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-09 ~ 2027-01-10",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-11-30T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-13T16:13:10.866Z"
-    },
-    {
       "id": "melon:13408",
       "source": "melon",
       "title": "다다다 2nd EP ‘FREDDIE’ 발매 기념 공연",
@@ -232,33 +120,6 @@
         {
           "label": "티켓오픈",
           "at": "2026-11-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-27T09:01:19.267Z"
-    },
-    {
-      "id": "melon:13407",
-      "source": "melon",
-      "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026112616225373151787-f819-42e8-a3b1-6fb848e684a6.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매",
-          "at": "2026-11-30T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-04T20:00:00+09:00",
           "timeKnown": true
         }
       ],
@@ -353,33 +214,6 @@
       "firstSeen": "2026-11-26T15:43:37.684Z"
     },
     {
-      "id": "nol:16010",
-      "source": "nol",
-      "title": "JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016892",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016892_p.gif",
-      "venue": "BEXCO",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-01 ~ 2027-01-03",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "멤버십 선예매",
-          "at": "2026-11-27T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-11-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-20T09:07:54.252Z"
-    },
-    {
       "id": "melon:13352",
       "source": "melon",
       "title": "TONE STUDIO LIVE 〈여유와설빈〉",
@@ -422,6 +256,33 @@
         }
       ],
       "firstSeen": "2026-11-27T09:01:19.267Z"
+    },
+    {
+      "id": "melon:13301",
+      "source": "melon",
+      "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13301",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261113172345c4a140bc-50a5-4a45-a133-be915dbd68da.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매",
+          "at": "2026-11-30T18:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-11-30T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-16T18:24:35.302Z"
     },
     {
       "id": "nol:15999",
@@ -571,6 +432,38 @@
       "firstSeen": "2026-11-26T15:43:37.684Z"
     },
     {
+      "id": "melon:13400",
+      "source": "melon",
+      "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL 회차 추가",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261126134512dbee3928-cc17-4f4f-865a-e5f7ec0b13b9.jpg/melon/resize/160x225/strip/true",
+      "venue": "고려대학교 화정체육관",
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매 1차",
+          "at": "2026-11-30T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "선예매 2차",
+          "at": "2026-12-02T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-03T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-26T05:25:03.507Z"
+    },
+    {
       "id": "nol:16042",
       "source": "nol",
       "title": "Lacuna (라쿠나) EP [anemoia] 발매 기념 쇼케이스",
@@ -613,6 +506,33 @@
         }
       ],
       "firstSeen": "2026-11-27T09:01:19.267Z"
+    },
+    {
+      "id": "nol:15945",
+      "source": "nol",
+      "title": "2027 SUPER JUNIOR-D＆E CONCERT",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016656",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016656_p.gif",
+      "venue": "네이버 아레나 앳 인스파이어",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-09 ~ 2027-01-10",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-11-30T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-02T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-13T16:13:10.866Z"
     },
     {
       "id": "nol:16050",
@@ -784,6 +704,55 @@
       "firstSeen": "2026-11-30T04:08:43.741Z"
     },
     {
+      "id": "nol:16026",
+      "source": "nol",
+      "title": "2027 라포엠 단독콘서트 〈LA POEM SYMPHONY〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/P0004954",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/P0/P0004954_p.gif",
+      "venue": "세종문화회관 대극장",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-02 ~ 2027-01-03",
+      "exclusive": false,
+      "cast": "라포엠",
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-11-30T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-03T17:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-24T10:22:31.086Z"
+    },
+    {
+      "id": "nol:16061",
+      "source": "nol",
+      "title": "2026-27 이무진 전국투어 콘서트 [겨울 인사 : From Winter] - 서울",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017233",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017233_p.gif",
+      "venue": "연세대학교 대강당",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-16 ~ 2027-01-17",
+      "exclusive": false,
+      "cast": "- 출연진: 이무진",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-03T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T16:07:09.012Z"
+    },
+    {
       "id": "nol:15843",
       "source": "nol",
       "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON",
@@ -876,6 +845,33 @@
         {
           "label": "일반예매",
           "at": "2026-12-04T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-27T09:01:19.267Z"
+    },
+    {
+      "id": "melon:13407",
+      "source": "melon",
+      "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026112616225373151787-f819-42e8-a3b1-6fb848e684a6.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매",
+          "at": "2026-11-30T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-04T20:00:00+09:00",
           "timeKnown": true
         }
       ],
