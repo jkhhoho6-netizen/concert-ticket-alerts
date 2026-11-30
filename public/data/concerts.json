@@ -1,41 +1,19 @@
 {
-  "updatedAt": "2026-11-29T16:29:19.628Z",
+  "updatedAt": "2026-11-30T04:08:43.741Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 11,
-      "checkedAt": "2026-11-29T16:29:19.628Z"
+      "count": 13,
+      "checkedAt": "2026-11-30T04:08:43.741Z"
     },
     "melon": {
       "ok": true,
-      "count": 37,
-      "checkedAt": "2026-11-29T16:29:19.628Z"
+      "count": 41,
+      "checkedAt": "2026-11-30T04:08:43.741Z"
     }
   },
   "items": [
-    {
-      "id": "nol:16057",
-      "source": "nol",
-      "title": "Hey : Day 2027 COUNTDOWN PARTY",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017196",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017196_p.gif",
-      "venue": "문화비축기지 T2 공연장",
-      "region": "서울",
-      "genre": "콘서트 - 랩/힙합",
-      "showDates": "2026-12-31 ~ 2027-01-01",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-11-30T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-27T09:01:19.267Z"
-    },
     {
       "id": "melon:13383",
       "source": "melon",
@@ -106,6 +84,28 @@
         }
       ],
       "firstSeen": "2026-11-16T18:24:35.302Z"
+    },
+    {
+      "id": "melon:13416",
+      "source": "melon",
+      "title": "YVES TOUR 2026 THE HOMECOMING",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13416",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611300910108283c265-24ae-4d5c-91e2-b4bf2b201ad9.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-11-30T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T04:08:43.741Z"
     },
     {
       "id": "nol:16026",
@@ -331,6 +331,28 @@
       "firstSeen": "2026-11-23T12:21:43.734Z"
     },
     {
+      "id": "melon:13402",
+      "source": "melon",
+      "title": "In A Minute 2026 Fanmeeting 〈IN A MINUTE : OUR MINUTE〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13402",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026112511455270965c37-1640-471e-b89b-fe486ea5a0fc.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-11-30T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-26T15:43:37.684Z"
+    },
+    {
       "id": "nol:16010",
       "source": "nol",
       "title": "JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN",
@@ -505,6 +527,28 @@
       "firstSeen": "2026-11-18T10:40:06.450Z"
     },
     {
+      "id": "nol:16062",
+      "source": "nol",
+      "title": "Kiss ＆ Ride : Give ＆ Groove 2026",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017173",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017173_p.gif",
+      "venue": "현대카드 언더스테이지",
+      "region": "서울",
+      "genre": "뮤지컬 - 기타",
+      "showDates": "2026-12-26",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-02T12:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T04:08:43.741Z"
+    },
+    {
       "id": "nol:16051",
       "source": "nol",
       "title": "COUNTDOWN FANTASY 2026-2027 - 우선입장권",
@@ -615,6 +659,28 @@
       "firstSeen": "2026-11-25T14:16:51.623Z"
     },
     {
+      "id": "melon:13417",
+      "source": "melon",
+      "title": "eldon 단독 공연 〈THE COMIC BOOK〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13417",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261130113815977aeef1-72cf-4cab-900b-9b94b532de11.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-02T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T04:08:43.741Z"
+    },
+    {
       "id": "nol:16033",
       "source": "nol",
       "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING-",
@@ -672,6 +738,50 @@
         }
       ],
       "firstSeen": "2026-11-26T15:43:37.684Z"
+    },
+    {
+      "id": "nol:16064",
+      "source": "nol",
+      "title": "조항조 전국투어 콘서트 : 생각 - 안양",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017278",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017278_p.gif",
+      "venue": "안양아트센터 관악홀",
+      "region": "경기",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-01-23",
+      "exclusive": false,
+      "cast": "출연 : 조항조",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-03T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T04:08:43.741Z"
+    },
+    {
+      "id": "nol:16063",
+      "source": "nol",
+      "title": "THE GREATEST: 전율 소향 X 김기태 - 안양",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017277",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017277_p.gif",
+      "venue": "안양아트센터 관악홀",
+      "region": "경기",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-01-24",
+      "exclusive": false,
+      "cast": "출연 : 소향, 김기태",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-03T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T04:08:43.741Z"
     },
     {
       "id": "nol:15843",
@@ -733,7 +843,7 @@
       "title": "재규어 중사 첫 단독 콘서트 'Bad Boy Ballad' : 롤링 32주년 기념공연",
       "round": null,
       "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13399",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261125114237a522eac7-0a0a-4c7d-a711-40e4d45d0f0d.jpg/melon/resize/160x225/strip/true",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611300832143c1e84e1-c8b1-4ce6-b0a7-78ad99bd793d.jpg/melon/resize/160x225/strip/true",
       "venue": null,
       "region": null,
       "genre": null,
@@ -797,6 +907,28 @@
         }
       ],
       "firstSeen": "2026-11-23T12:21:43.734Z"
+    },
+    {
+      "id": "melon:13415",
+      "source": "melon",
+      "title": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13415",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611271602423d775d87-e7ee-4e59-a21d-a49a73783587.png/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-09T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-30T04:08:43.741Z"
     },
     {
       "id": "melon:13340",
