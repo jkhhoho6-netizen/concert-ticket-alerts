@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T04:19:31.932Z",
+  "updatedAt": "2026-12-03T04:15:36.240Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 18,
-      "checkedAt": "2026-12-02T04:19:31.932Z"
+      "count": 14,
+      "checkedAt": "2026-12-03T04:15:36.240Z"
     },
     "melon": {
       "ok": false,
@@ -15,278 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "nol:16051",
-      "source": "nol",
-      "title": "COUNTDOWN FANTASY 2026-2027 - 우선입장권",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017204",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017204_p.gif",
-      "venue": "킨텍스 제2전시장 6,7,8,9홀",
-      "region": "경기",
-      "genre": "콘서트 - 페스티벌",
-      "showDates": "2026-12-31",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-02T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-26T15:43:37.684Z"
-    },
-    {
-      "id": "nol:16042",
-      "source": "nol",
-      "title": "Lacuna (라쿠나) EP [anemoia] 발매 기념 쇼케이스",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017145",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017145_p.gif",
-      "venue": "RMaC컨벤션센터",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2026-12-07",
-      "exclusive": true,
-      "cast": "Lacuna (라쿠나)",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-02T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-25T14:16:51.623Z"
-    },
-    {
-      "id": "melon:13411",
-      "source": "melon",
-      "title": "2027 어노잉박스 첫 단독공연 〈어노잉박쇼 vol.1 : First Impact〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13411",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261127083705fb87ccb9-287a-4d88-8092-6d38c9ca4561.png/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-27T09:01:19.267Z"
-    },
-    {
-      "id": "nol:15945",
-      "source": "nol",
-      "title": "2027 SUPER JUNIOR-D＆E CONCERT",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016656",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016656_p.gif",
-      "venue": "네이버 아레나 앳 인스파이어",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-09 ~ 2027-01-10",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-11-30T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-13T16:13:10.866Z"
-    },
-    {
-      "id": "nol:16050",
-      "source": "nol",
-      "title": "김용빈 전국투어 콘서트 ‘동행’ in 성남",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017205",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017205_p.gif",
-      "venue": "성남아트센터 오페라하우스",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-01-09 ~ 2027-01-10",
-      "exclusive": false,
-      "cast": "김용빈",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-26T05:25:03.507Z"
-    },
-    {
-      "id": "melon:13384",
-      "source": "melon",
-      "title": "먼데이프로젝트 시즌9 [YEGNY 단독 콘서트 ‘Merry YEGNY!’]",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13384",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261124150709ef2c161f-3c64-45fc-99e1-856691d68dcf.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-25T14:16:51.623Z"
-    },
-    {
-      "id": "nol:16033",
-      "source": "nol",
-      "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING-",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017099",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017099_p.gif",
-      "venue": "세종대학교 대양홀",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-09 ~ 2027-01-10",
-      "exclusive": true,
-      "cast": "iKON(JAY, BOBBY, SONG, CHAN)",
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-07T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-24T10:22:31.086Z"
-    },
-    {
-      "id": "melon:13396",
-      "source": "melon",
-      "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261126145454e5c2f3e4-ffb6-4d40-b244-19bd2eb656d8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매 1차",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "선예매 2차",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-04T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-26T15:43:37.684Z"
-    },
-    {
-      "id": "melon:13319",
-      "source": "melon",
-      "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611181314156e3dcd4a-34f9-49fa-9d46-6b5911f50140.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매 1차",
-          "at": "2026-12-01T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "선예매 2차",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-18T10:40:06.450Z"
-    },
-    {
-      "id": "nol:16064",
-      "source": "nol",
-      "title": "조항조 전국투어 콘서트 : 생각 - 안양",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017278",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017278_p.gif",
-      "venue": "안양아트센터 관악홀",
-      "region": "경기",
-      "genre": "콘서트 - 발라드",
-      "showDates": "2027-01-23",
-      "exclusive": false,
-      "cast": "출연 : 조항조",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-03T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-30T04:08:43.741Z"
-    },
-    {
-      "id": "nol:16063",
-      "source": "nol",
-      "title": "THE GREATEST: 전율 소향 X 김기태 - 안양",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017277",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017277_p.gif",
-      "venue": "안양아트센터 관악홀",
-      "region": "경기",
-      "genre": "콘서트 - 발라드",
-      "showDates": "2027-01-24",
-      "exclusive": false,
-      "cast": "출연 : 소향, 김기태",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-03T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-30T04:08:43.741Z"
-    },
     {
       "id": "nol:16026",
       "source": "nol",
@@ -477,6 +205,92 @@
         }
       ],
       "firstSeen": "2026-11-26T05:25:03.507Z"
+    },
+    {
+      "id": "melon:13396",
+      "source": "melon",
+      "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261126145454e5c2f3e4-ffb6-4d40-b244-19bd2eb656d8.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매 1차",
+          "at": "2026-12-02T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "선예매 2차",
+          "at": "2026-12-03T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-04T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-26T15:43:37.684Z"
+    },
+    {
+      "id": "melon:13319",
+      "source": "melon",
+      "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611181314156e3dcd4a-34f9-49fa-9d46-6b5911f50140.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매 1차",
+          "at": "2026-12-01T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "선예매 2차",
+          "at": "2026-12-02T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-03T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-18T10:40:06.450Z"
+    },
+    {
+      "id": "nol:16083",
+      "source": "nol",
+      "title": "Hey : Day 2027 COUNTDOWN PARTY",
+      "round": "2차티켓오픈",
+      "url": "https://nol.yanolja.com/ticket/products/26017196",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017196_p.gif",
+      "venue": "문화비축기지 T2 실내공연장",
+      "region": "서울",
+      "genre": "콘서트 - 랩/힙합",
+      "showDates": "2026-12-31 ~ 2027-01-01",
+      "exclusive": false,
+      "cast": "루피 (Loopy)<br>노엘 (NO:EL)<br>제네더질라 (ZENE THE ZILLA)<br>노선 (Nosun)",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-04T12:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-03T04:15:36.240Z"
     },
     {
       "id": "nol:16056",
@@ -675,6 +489,33 @@
       "firstSeen": "2026-11-23T12:21:43.734Z"
     },
     {
+      "id": "nol:16033",
+      "source": "nol",
+      "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING-",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017099",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017099_p.gif",
+      "venue": "세종대학교 대양홀",
+      "region": "서울",
+      "genre": "콘서트 - 팬미팅",
+      "showDates": "2027-01-09 ~ 2027-01-10",
+      "exclusive": true,
+      "cast": "iKON(JAY, BOBBY, SONG, CHAN)",
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-02T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-07T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-24T10:22:31.086Z"
+    },
+    {
       "id": "melon:13427",
       "source": "melon",
       "title": "나타샤 단독 콘서트 ‘신년회’ : 롤링 32주년 기념공연",
@@ -717,6 +558,28 @@
         }
       ],
       "firstSeen": "2026-11-30T04:08:43.741Z"
+    },
+    {
+      "id": "nol:16089",
+      "source": "nol",
+      "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 성남",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017409",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017409_p.gif",
+      "venue": "성남아트센터 오페라하우스",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-02-20 ~ 2027-02-21",
+      "exclusive": false,
+      "cast": "손태진",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-10T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-03T04:15:36.240Z"
     },
     {
       "id": "nol:16078",
