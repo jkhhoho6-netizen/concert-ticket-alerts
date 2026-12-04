@@ -1,340 +1,40 @@
 {
-  "updatedAt": "2026-12-03T04:15:36.240Z",
+  "updatedAt": "2026-12-04T05:31:15.725Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 14,
-      "checkedAt": "2026-12-03T04:15:36.240Z"
+      "count": 11,
+      "checkedAt": "2026-12-04T05:31:15.725Z"
     },
     "melon": {
-      "ok": false,
-      "count": 35,
-      "checkedAt": "2026-12-01T06:51:21.019Z",
-      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
+      "ok": true,
+      "count": 31,
+      "checkedAt": "2026-12-04T05:31:15.725Z"
     }
   },
   "items": [
     {
-      "id": "nol:16026",
-      "source": "nol",
-      "title": "2027 라포엠 단독콘서트 〈LA POEM SYMPHONY〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/P0004954",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/P0/P0004954_p.gif",
-      "venue": "세종문화회관 대극장",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-02 ~ 2027-01-03",
-      "exclusive": false,
-      "cast": "라포엠",
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-11-30T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-03T17:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-24T10:22:31.086Z"
-    },
-    {
-      "id": "nol:16061",
-      "source": "nol",
-      "title": "2026-27 이무진 전국투어 콘서트 [겨울 인사 : From Winter] - 서울",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017258",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017258_p.gif",
-      "venue": "연세대학교 대강당",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-16 ~ 2027-01-17",
-      "exclusive": false,
-      "cast": "- 출연진: 이무진",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-03T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-30T16:07:09.012Z"
-    },
-    {
-      "id": "melon:13430",
+      "id": "melon:13433",
       "source": "melon",
-      "title": "12tone : Sound & Scent",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13430",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612010955238fd26a30-1942-4c6a-9dab-510e4c2d9c99.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
-    },
-    {
-      "id": "melon:13428",
-      "source": "melon",
-      "title": "2026 PARK DOHA Christmas Fancon : Santa Made Me Text You",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13428",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261130115220e64a7acf-51bc-47b3-92c2-1985a9d62673.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
-    },
-    {
-      "id": "nol:15843",
-      "source": "nol",
-      "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26015983",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015983_p.gif",
-      "venue": "NAVER ARENA at INSPIRE",
-      "region": "인천",
-      "genre": "콘서트",
-      "showDates": "2027-01-22 ~ 2027-01-24",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 멤버십 선예매",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 멤버십 선예매",
-          "at": "2026-12-07T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-08T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-03T10:00:17.711Z"
-    },
-    {
-      "id": "melon:13410",
-      "source": "melon",
-      "title": "기쿠하시 연말 단독 콘서트 ‘너의 블루’",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13410",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261126132512ea7e4059-91bf-42b2-9e7b-ebaded600584.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-27T09:01:19.267Z"
-    },
-    {
-      "id": "melon:13419",
-      "source": "melon",
-      "title": "숲세권 라이브 : 우예린 단독 공연 〈snowdrop〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13419",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/2026112717120677fd3e0b-34da-48bf-8a05-230c1d087f6e.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
-    },
-    {
-      "id": "melon:13399",
-      "source": "melon",
-      "title": "재규어 중사 첫 단독 콘서트 'Bad Boy Ballad' : 롤링 32주년 기념공연",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13399",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611300832143c1e84e1-c8b1-4ce6-b0a7-78ad99bd793d.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-26T05:25:03.507Z"
-    },
-    {
-      "id": "melon:13396",
-      "source": "melon",
-      "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261126145454e5c2f3e4-ffb6-4d40-b244-19bd2eb656d8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매 1차",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "선예매 2차",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-04T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-26T15:43:37.684Z"
-    },
-    {
-      "id": "melon:13319",
-      "source": "melon",
-      "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611181314156e3dcd4a-34f9-49fa-9d46-6b5911f50140.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매 1차",
-          "at": "2026-12-01T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "선예매 2차",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-03T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-18T10:40:06.450Z"
-    },
-    {
-      "id": "nol:16083",
-      "source": "nol",
-      "title": "Hey : Day 2027 COUNTDOWN PARTY",
-      "round": "2차티켓오픈",
-      "url": "https://nol.yanolja.com/ticket/products/26017196",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017196_p.gif",
-      "venue": "문화비축기지 T2 실내공연장",
-      "region": "서울",
-      "genre": "콘서트 - 랩/힙합",
-      "showDates": "2026-12-31 ~ 2027-01-01",
-      "exclusive": false,
-      "cast": "루피 (Loopy)<br>노엘 (NO:EL)<br>제네더질라 (ZENE THE ZILLA)<br>노선 (Nosun)",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-04T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-03T04:15:36.240Z"
-    },
-    {
-      "id": "nol:16056",
-      "source": "nol",
-      "title": "2026 김동원 팬미팅 〈MY MOTIVE〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017159",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017159_p.gif",
-      "venue": "cassette studio",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2026-12-20",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-04T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-27T09:01:19.267Z"
-    },
-    {
-      "id": "nol:16077",
-      "source": "nol",
       "title": "2027 무명전설 전국투어 콘서트 - 서울앵콜",
       "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017346",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017346_p.gif",
-      "venue": "고려대학교 화정체육관",
-      "region": "서울",
-      "genre": "콘서트 - 포크/트로트",
-      "showDates": "2027-02-20 ~ 2027-02-21",
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13433",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261201150729500380c8-218f-4b57-aff8-2481283435d2.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
       "exclusive": false,
-      "cast": "무명전설 TOP7",
+      "cast": null,
       "opens": [
         {
-          "label": "일반예매",
+          "label": "티켓오픈",
           "at": "2026-12-04T14:00:00+09:00",
           "timeKnown": true
         }
       ],
-      "firstSeen": "2026-12-02T04:19:31.932Z"
+      "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
       "id": "nol:16081",
@@ -357,6 +57,28 @@
         }
       ],
       "firstSeen": "2026-12-02T04:19:31.932Z"
+    },
+    {
+      "id": "melon:13436",
+      "source": "melon",
+      "title": "2026 PARK DOHA 8th SINGLE : CLICK CLACK",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13436",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612011113055e85eb35-44c6-401e-8ef6-f1aef4179ad3.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-04T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
       "id": "nol:15999",
@@ -386,6 +108,28 @@
       "firstSeen": "2026-11-19T09:28:16.021Z"
     },
     {
+      "id": "melon:13437",
+      "source": "melon",
+      "title": "다다다 〈크리스마스 파티〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13437",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261201112431b51252e7-545b-49d1-a96e-221a231144fc.png/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-04T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
       "id": "nol:16069",
       "source": "nol",
       "title": "홍경민 매달리스트 콘서트 Season 4 - 1월콘서트",
@@ -406,6 +150,28 @@
         }
       ],
       "firstSeen": "2026-12-01T06:51:21.019Z"
+    },
+    {
+      "id": "melon:13443",
+      "source": "melon",
+      "title": "ROCKSTARS AND SMOKING BARRELS VOL.03 — 베이비카이트(Babykite) 단독 공연",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13443",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120223260253d5e330-bc19-4e5d-b70f-11fa7df6d048.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-07T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
       "id": "nol:16079",
@@ -489,6 +255,82 @@
       "firstSeen": "2026-11-23T12:21:43.734Z"
     },
     {
+      "id": "nol:15843",
+      "source": "nol",
+      "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26015983",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015983_p.gif",
+      "venue": "NAVER ARENA at INSPIRE",
+      "region": "인천",
+      "genre": "콘서트",
+      "showDates": "2027-01-22 ~ 2027-01-24",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 멤버십 선예매",
+          "at": "2026-12-03T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 멤버십 선예매",
+          "at": "2026-12-07T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-08T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-03T10:00:17.711Z"
+    },
+    {
+      "id": "melon:13442",
+      "source": "melon",
+      "title": "숲세권 라이브 : 하은 단독 공연 〈Mistletoe〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13442",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120216370636deab9e-2a84-49cb-851d-90409c4df153.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-07T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "melon:13445",
+      "source": "melon",
+      "title": "A Voice of One Shouting 추가회차",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13445",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612041023140394f7b0-5a5e-42d1-92fb-08a2adc80994.jpg/melon/resize/160x225/strip/true",
+      "venue": "서울여대 대강당",
+      "region": null,
+      "genre": null,
+      "showDates": "2025년 12월 25일(금요일) 오후 6시 30분",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-07T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
       "id": "nol:16033",
       "source": "nol",
       "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING-",
@@ -516,6 +358,28 @@
       "firstSeen": "2026-11-24T10:22:31.086Z"
     },
     {
+      "id": "melon:13435",
+      "source": "melon",
+      "title": "TONE STUDIO LIVE 〈우수현〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13435",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612011139536d9ae94b-74e5-4eda-881c-6348254f8e87.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-07T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
       "id": "melon:13427",
       "source": "melon",
       "title": "나타샤 단독 콘서트 ‘신년회’ : 롤링 32주년 기념공연",
@@ -536,6 +400,50 @@
         }
       ],
       "firstSeen": "2026-12-01T06:51:21.019Z"
+    },
+    {
+      "id": "melon:13432",
+      "source": "melon",
+      "title": "TONE STUDIO LIVE 〈TheyNeverChange〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13432",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261201111851f4a97081-2fd3-4192-bf82-20fed83219d2.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-08T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "nol:16106",
+      "source": "nol",
+      "title": "2027 CHA WOOMIN FANMEETING [WRITTEN BY:TAKE 3]",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017482",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017482_p.gif",
+      "venue": "큐브컨벤션센터",
+      "region": "서울",
+      "genre": "콘서트 - 팬미팅",
+      "showDates": "2027-01-09",
+      "exclusive": true,
+      "cast": "출연배우: 차우민",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-09T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
       "id": "melon:13415",
@@ -560,6 +468,55 @@
       "firstSeen": "2026-11-30T04:08:43.741Z"
     },
     {
+      "id": "nol:16105",
+      "source": "nol",
+      "title": "2027 서은광 콘서트 〈LIGHTS ON〉 in Seoul",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017443",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017443_p.gif",
+      "venue": "올림픽공원 올림픽홀",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-02 ~ 2027-01-03",
+      "exclusive": true,
+      "cast": "서은광",
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-09T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "melon:13446",
+      "source": "melon",
+      "title": "숲세권 라이브 : 임영민 단독 공연 〈Holly〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13446",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120411042623e278e7-56e2-4d7d-9fe5-a2e3d69c70c8.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-09T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
       "id": "nol:16089",
       "source": "nol",
       "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 성남",
@@ -580,6 +537,50 @@
         }
       ],
       "firstSeen": "2026-12-03T04:15:36.240Z"
+    },
+    {
+      "id": "melon:13440",
+      "source": "melon",
+      "title": "Hi-Fi Un!corn LIVE 2027 ‘TURN THE PAGE’ : 롤링32주년 기념공연",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13440",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261202115546ae6381b0-dbe1-409e-9be9-027b84747dea.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-10T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "melon:13441",
+      "source": "melon",
+      "title": "Shinsei Kamattechan Extra Live in Seoul 「17세의 처방전」",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13441",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120211425453b772c0-1e72-4df6-bd7f-727009ef12bc.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-11T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
       "id": "nol:16078",
