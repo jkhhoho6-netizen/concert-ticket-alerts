@@ -1,85 +1,19 @@
 {
-  "updatedAt": "2026-12-04T14:05:35.359Z",
+  "updatedAt": "2026-12-04T21:58:55.621Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 11,
-      "checkedAt": "2026-12-04T14:05:35.359Z"
+      "checkedAt": "2026-12-04T21:58:55.621Z"
     },
     "melon": {
       "ok": true,
-      "count": 35,
-      "checkedAt": "2026-12-04T14:05:35.359Z"
+      "count": 32,
+      "checkedAt": "2026-12-04T21:58:55.621Z"
     }
   },
   "items": [
-    {
-      "id": "melon:13433",
-      "source": "melon",
-      "title": "2027 무명전설 전국투어 콘서트 - 서울앵콜",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13433",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261201150729500380c8-218f-4b57-aff8-2481283435d2.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-04T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13436",
-      "source": "melon",
-      "title": "2026 PARK DOHA 8th SINGLE : CLICK CLACK",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13436",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612011113055e85eb35-44c6-401e-8ef6-f1aef4179ad3.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-04T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13437",
-      "source": "melon",
-      "title": "다다다 〈크리스마스 파티〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13437",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261201112431b51252e7-545b-49d1-a96e-221a231144fc.png/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-04T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
     {
       "id": "nol:16069",
       "source": "nol",
