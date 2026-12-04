@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-04T05:31:15.725Z",
+  "updatedAt": "2026-12-04T14:05:35.359Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 11,
-      "checkedAt": "2026-12-04T05:31:15.725Z"
+      "checkedAt": "2026-12-04T14:05:35.359Z"
     },
     "melon": {
       "ok": true,
-      "count": 31,
-      "checkedAt": "2026-12-04T05:31:15.725Z"
+      "count": 35,
+      "checkedAt": "2026-12-04T14:05:35.359Z"
     }
   },
   "items": [
@@ -37,28 +37,6 @@
       "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
-      "id": "nol:16081",
-      "source": "nol",
-      "title": "2026 DAWN ALONE ‘던홀로집에’",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017363",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017363_p.gif",
-      "venue": "성신여대 운정그린캠퍼스 대강당",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2026-12-20",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-04T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-02T04:19:31.932Z"
-    },
-    {
       "id": "melon:13436",
       "source": "melon",
       "title": "2026 PARK DOHA 8th SINGLE : CLICK CLACK",
@@ -79,33 +57,6 @@
         }
       ],
       "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "nol:15999",
-      "source": "nol",
-      "title": "2026 PLAVE World Tour [KEEP IT MANIC] Encore",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016784",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016784_p.gif",
-      "venue": "고척스카이돔",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-22 ~ 2027-01-24",
-      "exclusive": true,
-      "cast": "PLAVE(플레이브)",
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-01T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-04T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-19T09:28:16.021Z"
     },
     {
       "id": "melon:13437",
@@ -150,6 +101,28 @@
         }
       ],
       "firstSeen": "2026-12-01T06:51:21.019Z"
+    },
+    {
+      "id": "melon:13448",
+      "source": "melon",
+      "title": "세대공감 · 연말 대통합 스페셜",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13448",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612041145125a7829d1-37ce-4b0e-9826-ae99559a480c.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-07T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T14:05:35.359Z"
     },
     {
       "id": "melon:13443",
@@ -402,6 +375,28 @@
       "firstSeen": "2026-12-01T06:51:21.019Z"
     },
     {
+      "id": "melon:13450",
+      "source": "melon",
+      "title": "윤딴딴 Live Day 26년 겨울",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13450",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204120249888cf314-b276-4ed1-94a5-dcdd2992d8eb.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-08T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T14:05:35.359Z"
+    },
+    {
       "id": "melon:13432",
       "source": "melon",
       "title": "TONE STUDIO LIVE 〈TheyNeverChange〉",
@@ -495,6 +490,28 @@
       "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
+      "id": "nol:16109",
+      "source": "nol",
+      "title": "2026 소수빈 단독공연 〈늘 그래왔던 것처럼 앞으로도〉 in 부산",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017503",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017503_p.gif",
+      "venue": "소향씨어터 우리은행홀",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-02 ~ 2027-01-03",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-09T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T14:05:35.359Z"
+    },
+    {
       "id": "melon:13446",
       "source": "melon",
       "title": "숲세권 라이브 : 임영민 단독 공연 〈Holly〉",
@@ -559,6 +576,72 @@
         }
       ],
       "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "melon:13451",
+      "source": "melon",
+      "title": "KESSOKUBAND ASIA TOUR 2027 “To Asia.”",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204152704e0f47b74-6372-4a44-8373-ed66ebc879f3.png/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-10T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T14:05:35.359Z"
+    },
+    {
+      "id": "nol:16108",
+      "source": "nol",
+      "title": "스탠딩에그 ＆ 브로콜리너마저 그리고 오케스트라 - 춘천",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017497",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017497_p.gif",
+      "venue": "강원대 백령아트센터",
+      "region": "강원",
+      "genre": "콘서트 - 인디",
+      "showDates": "2027-01-30",
+      "exclusive": false,
+      "cast": "스탠딩에그, 브로콜리너마저",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T16:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T14:05:35.359Z"
+    },
+    {
+      "id": "melon:13449",
+      "source": "melon",
+      "title": "스탠딩에그 & 브로콜리너마저 그리고 오케스트라 춘천 공연 / 오케스트라너머 시리즈",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13449",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204120000d858e8e3-ff3c-46eb-b2a9-a02675a132d2.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-11T16:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T14:05:35.359Z"
     },
     {
       "id": "melon:13441",
