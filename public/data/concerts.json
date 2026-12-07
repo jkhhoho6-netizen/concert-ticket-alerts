@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T01:28:16.700Z",
+  "updatedAt": "2026-12-07T10:29:39.392Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 11,
-      "checkedAt": "2026-12-07T01:28:16.700Z"
+      "count": 15,
+      "checkedAt": "2026-12-07T10:29:39.392Z"
     },
     "melon": {
       "ok": false,
@@ -15,28 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "nol:16069",
-      "source": "nol",
-      "title": "홍경민 매달리스트 콘서트 Season 4 - 1월콘서트",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017301",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017301_p.gif",
-      "venue": "구름아래소극장",
-      "region": "서울",
-      "genre": "콘서트 - 발라드",
-      "showDates": "2027-01-10",
-      "exclusive": false,
-      "cast": "홍경민",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-07T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
-    },
     {
       "id": "melon:13448",
       "source": "melon",
@@ -80,38 +58,6 @@
         }
       ],
       "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "nol:16079",
-      "source": "nol",
-      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016788",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
-      "venue": "고척스카이돔",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-01 ~ 2027-01-02",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 페이지 선예매",
-          "at": "2026-12-07T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 선예매",
-          "at": "2026-12-08T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-02T04:19:31.932Z"
     },
     {
       "id": "melon:13423",
@@ -286,6 +232,38 @@
         }
       ],
       "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "nol:16079",
+      "source": "nol",
+      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016788",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
+      "venue": "고척스카이돔",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-01 ~ 2027-01-02",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 페이지 선예매",
+          "at": "2026-12-07T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 선예매",
+          "at": "2026-12-08T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-09T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-02T04:19:31.932Z"
     },
     {
       "id": "melon:13427",
@@ -491,6 +469,28 @@
       "firstSeen": "2026-12-03T04:15:36.240Z"
     },
     {
+      "id": "nol:16127",
+      "source": "nol",
+      "title": "장범준 겨울 공연 〈나의 정원〉 - 세종",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017565",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017565_p.gif",
+      "venue": "세종문화예술회관",
+      "region": "세종",
+      "genre": "콘서트",
+      "showDates": "2027-02-20",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-10T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
+    },
+    {
       "id": "melon:13440",
       "source": "melon",
       "title": "Hi-Fi Un!corn LIVE 2027 ‘TURN THE PAGE’ : 롤링32주년 기념공연",
@@ -579,6 +579,28 @@
       "firstSeen": "2026-12-04T14:05:35.359Z"
     },
     {
+      "id": "nol:16126",
+      "source": "nol",
+      "title": "베이비카이트(Babykite) 단독 공연",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017563",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017563_p.gif",
+      "venue": "MZW 무작위",
+      "region": "서울",
+      "genre": "콘서트 - Rock/메탈",
+      "showDates": "2026-12-19",
+      "exclusive": false,
+      "cast": "- 출연: 베이비카이트(Babykite)",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
+    },
+    {
       "id": "melon:13441",
       "source": "melon",
       "title": "Shinsei Kamattechan Extra Live in Seoul 「17세의 처방전」",
@@ -599,6 +621,55 @@
         }
       ],
       "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
+      "id": "nol:16119",
+      "source": "nol",
+      "title": "임지우 단독 콘서트 ‘You‘re Invited’",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017515",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017515_p.gif",
+      "venue": null,
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-03",
+      "exclusive": true,
+      "cast": "임지우(imzoo)",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
+    },
+    {
+      "id": "nol:16124",
+      "source": "nol",
+      "title": "2027 이창섭 단독 콘서트 〈Onknown〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017268",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017268_p.gif",
+      "venue": "장충체육관",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-14T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-15T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
     },
     {
       "id": "nol:16078",
@@ -653,6 +724,38 @@
         }
       ],
       "firstSeen": "2026-11-20T17:59:06.110Z"
+    },
+    {
+      "id": "nol:16115",
+      "source": "nol",
+      "title": "JEONGHAN X JOSHUA JOURNEY INTO[DREAMING]- BUSAN",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017337",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
+      "venue": "벡스코 제1전시장 ",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": "JEONGHAN X JOSHUA",
+      "opens": [
+        {
+          "label": "국내 페이지 멤버십 선예매",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 멤버십 선예매",
+          "at": "2026-12-21T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
     },
     {
       "id": "melon:13413",
