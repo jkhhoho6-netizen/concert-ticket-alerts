@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T10:29:39.392Z",
+  "updatedAt": "2026-12-08T00:00:07.909Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 15,
-      "checkedAt": "2026-12-07T10:29:39.392Z"
+      "count": 14,
+      "checkedAt": "2026-12-08T00:00:07.909Z"
     },
     "melon": {
       "ok": false,
@@ -16,70 +16,36 @@
   },
   "items": [
     {
-      "id": "melon:13448",
-      "source": "melon",
-      "title": "세대공감 · 연말 대통합 스페셜",
+      "id": "nol:16079",
+      "source": "nol",
+      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
       "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13448",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612041145125a7829d1-37ce-4b0e-9826-ae99559a480c.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016788",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
+      "venue": "고척스카이돔",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-01 ~ 2027-01-02",
       "exclusive": true,
       "cast": null,
       "opens": [
         {
-          "label": "티켓오픈",
-          "at": "2026-12-07T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T14:05:35.359Z"
-    },
-    {
-      "id": "melon:13443",
-      "source": "melon",
-      "title": "ROCKSTARS AND SMOKING BARRELS VOL.03 — 베이비카이트(Babykite) 단독 공연",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13443",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120223260253d5e330-bc19-4e5d-b70f-11fa7df6d048.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-07T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13423",
-      "source": "melon",
-      "title": "TUNE UP STAGE : ME TO ME",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13423",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261127105819cbeabf70-ccfa-464c-8423-454a02f661cb.jpg/melon/resize/160x225/strip/true",
-      "venue": "CJ 광흥창",
-      "region": null,
-      "genre": null,
-      "showDates": "12월 27일(일) 19:00",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
+          "label": "국내 페이지 선예매",
           "at": "2026-12-07T19:00:00+09:00",
           "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 선예매",
+          "at": "2026-12-08T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-09T19:00:00+09:00",
+          "timeKnown": true
         }
       ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
+      "firstSeen": "2026-12-02T04:19:31.932Z"
     },
     {
       "id": "melon:13349",
@@ -139,131 +105,6 @@
         }
       ],
       "firstSeen": "2026-11-03T10:00:17.711Z"
-    },
-    {
-      "id": "melon:13442",
-      "source": "melon",
-      "title": "숲세권 라이브 : 하은 단독 공연 〈Mistletoe〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13442",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120216370636deab9e-2a84-49cb-851d-90409c4df153.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-07T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13445",
-      "source": "melon",
-      "title": "A Voice of One Shouting 추가회차",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13445",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612041023140394f7b0-5a5e-42d1-92fb-08a2adc80994.jpg/melon/resize/160x225/strip/true",
-      "venue": "서울여대 대강당",
-      "region": null,
-      "genre": null,
-      "showDates": "2025년 12월 25일(금요일) 오후 6시 30분",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-07T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "nol:16033",
-      "source": "nol",
-      "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING-",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017099",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017099_p.gif",
-      "venue": "세종대학교 대양홀",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-09 ~ 2027-01-10",
-      "exclusive": true,
-      "cast": "iKON(JAY, BOBBY, SONG, CHAN)",
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-02T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-07T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-24T10:22:31.086Z"
-    },
-    {
-      "id": "melon:13435",
-      "source": "melon",
-      "title": "TONE STUDIO LIVE 〈우수현〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13435",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612011139536d9ae94b-74e5-4eda-881c-6348254f8e87.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-07T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "nol:16079",
-      "source": "nol",
-      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016788",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
-      "venue": "고척스카이돔",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-01 ~ 2027-01-02",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 페이지 선예매",
-          "at": "2026-12-07T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 선예매",
-          "at": "2026-12-08T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-02T04:19:31.932Z"
     },
     {
       "id": "melon:13427",
