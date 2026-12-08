@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T00:00:07.909Z",
+  "updatedAt": "2026-12-08T10:50:26.369Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 14,
-      "checkedAt": "2026-12-08T00:00:07.909Z"
+      "count": 17,
+      "checkedAt": "2026-12-08T10:50:26.369Z"
     },
     "melon": {
       "ok": false,
@@ -15,38 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "nol:16079",
-      "source": "nol",
-      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016788",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
-      "venue": "고척스카이돔",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-01 ~ 2027-01-02",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 페이지 선예매",
-          "at": "2026-12-07T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 선예매",
-          "at": "2026-12-08T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-02T04:19:31.932Z"
-    },
     {
       "id": "melon:13349",
       "source": "melon",
@@ -244,6 +212,38 @@
       "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
+      "id": "nol:16079",
+      "source": "nol",
+      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016788",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
+      "venue": "고척스카이돔",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-01 ~ 2027-01-02",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 페이지 선예매",
+          "at": "2026-12-07T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 선예매",
+          "at": "2026-12-08T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-09T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-02T04:19:31.932Z"
+    },
+    {
       "id": "nol:16109",
       "source": "nol",
       "title": "2026 소수빈 단독공연 〈늘 그래왔던 것처럼 앞으로도〉 in 부산",
@@ -420,6 +420,28 @@
       "firstSeen": "2026-12-04T14:05:35.359Z"
     },
     {
+      "id": "nol:16134",
+      "source": "nol",
+      "title": "2027 우리들의 발라드2 전국투어 콘서트 - 성남",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017578",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017578_p.gif",
+      "venue": "성남아트센터 오페라하우스",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-02-27",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T17:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-08T10:50:26.369Z"
+    },
+    {
       "id": "nol:16126",
       "source": "nol",
       "title": "베이비카이트(Babykite) 단독 공연",
@@ -496,7 +518,7 @@
       "region": "서울",
       "genre": "콘서트",
       "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": false,
+      "exclusive": true,
       "cast": null,
       "opens": [
         {
@@ -533,6 +555,92 @@
         }
       ],
       "firstSeen": "2026-12-02T04:19:31.932Z"
+    },
+    {
+      "id": "nol:16133",
+      "source": "nol",
+      "title": "［Play＆Stay］EVAN FAN LIVE ＇EVERLASTING＇IN KOREA + Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016980",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016980_p.gif",
+      "venue": "네이버 아레나 앳 인스파이어",
+      "region": "인천",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 멤버십 선구매",
+          "at": "2026-12-15T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 멤버십 선구매",
+          "at": "2026-12-16T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-17T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-08T10:50:26.369Z"
+    },
+    {
+      "id": "nol:16071",
+      "source": "nol",
+      "title": "EVAN FAN LIVE ‘EVERLASTING’ IN KOREA",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016904",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016904_p.gif",
+      "venue": "네이버 아레나 앳 인스파이어",
+      "region": "인천",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 페이지 선예매",
+          "at": "2026-12-15T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 선예매",
+          "at": "2026-12-16T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-17T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-01T06:51:21.019Z"
+    },
+    {
+      "id": "nol:16132",
+      "source": "nol",
+      "title": "2027 진성 단독 토크콘서트 ＂진성쑈＂-진주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017442",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017442_p.gif",
+      "venue": "경남문화예술회관",
+      "region": "경남",
+      "genre": "콘서트 - 포크/트로트",
+      "showDates": "2027-01-30",
+      "exclusive": false,
+      "cast": "출연가수: 진성<br>특별게스트: 나상도",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-16T13:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-08T10:50:26.369Z"
     },
     {
       "id": "melon:13340",
@@ -685,28 +793,6 @@
         }
       ],
       "firstSeen": "2026-10-19T08:51:52.912Z"
-    },
-    {
-      "id": "nol:16071",
-      "source": "nol",
-      "title": "EVAN FAN LIVE ‘EVERLASTING’ IN KOREA",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016904",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016904_p.gif",
-      "venue": "네이버 아레나 앳 인스파이어",
-      "region": "인천",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "9999-12-31T23:59:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
     }
   ]
 }
