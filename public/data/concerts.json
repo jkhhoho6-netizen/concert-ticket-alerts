@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-08T22:19:58.574Z",
+  "updatedAt": "2026-12-09T07:05:59.104Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 16,
-      "checkedAt": "2026-12-08T22:19:58.574Z"
+      "count": 19,
+      "checkedAt": "2026-12-09T07:05:59.104Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 30,
-      "checkedAt": "2026-12-08T22:19:58.574Z"
+      "checkedAt": "2026-12-08T22:19:58.574Z",
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
@@ -226,6 +227,28 @@
         }
       ],
       "firstSeen": "2026-12-08T22:19:58.574Z"
+    },
+    {
+      "id": "nol:16140",
+      "source": "nol",
+      "title": "2026 방민아 첫 단독 팬미팅 〈민아 방〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017557",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017557_p.gif",
+      "venue": "구름아래소극장",
+      "region": "서울",
+      "genre": "콘서트 - 팬미팅",
+      "showDates": "2026-12-23",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-10T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-09T07:05:59.104Z"
     },
     {
       "id": "nol:16089",
@@ -490,6 +513,50 @@
         }
       ],
       "firstSeen": "2026-12-07T10:29:39.392Z"
+    },
+    {
+      "id": "nol:16141",
+      "source": "nol",
+      "title": "2026 STREETFORCE SEOUL WORLD FINAL",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017609",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017609_p.gif",
+      "venue": "동대문 디자인 플라자 아트홀 1",
+      "region": "서울",
+      "genre": "콘서트 - 페스티벌",
+      "showDates": "2026-12-29",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-09T07:05:59.104Z"
+    },
+    {
+      "id": "nol:16138",
+      "source": "nol",
+      "title": "2027 오카시 단독 콘서트 〈THE FIRST〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017498",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017498_p.gif",
+      "venue": "명화라이브홀",
+      "region": "서울",
+      "genre": "콘서트 - 랩/힙합",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-09T07:05:59.104Z"
     },
     {
       "id": "nol:16124",
