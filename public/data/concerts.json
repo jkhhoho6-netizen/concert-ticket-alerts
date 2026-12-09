@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T07:05:59.104Z",
+  "updatedAt": "2026-12-09T22:23:47.380Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 19,
-      "checkedAt": "2026-12-09T07:05:59.104Z"
+      "count": 17,
+      "checkedAt": "2026-12-09T22:23:47.380Z"
     },
     "melon": {
       "ok": false,
@@ -15,153 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "nol:16106",
-      "source": "nol",
-      "title": "2027 CHA WOOMIN FANMEETING [WRITTEN BY:TAKE 3]",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017482",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017482_p.gif",
-      "venue": "큐브컨벤션센터",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-09",
-      "exclusive": true,
-      "cast": "출연배우: 차우민",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13415",
-      "source": "melon",
-      "title": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13415",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/202611271602423d775d87-e7ee-4e59-a21d-a49a73783587.png/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-09T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-30T04:08:43.741Z"
-    },
-    {
-      "id": "melon:13462",
-      "source": "melon",
-      "title": "2027 그_냥 단독콘서트 시_지 : 때맞춰 이르다",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13462",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120718112260723471-0290-4cc4-851e-89e6275e01a8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-09T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T22:19:58.574Z"
-    },
-    {
-      "id": "nol:16105",
-      "source": "nol",
-      "title": "2027 서은광 콘서트 〈LIGHTS ON〉 in Seoul",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017443",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017443_p.gif",
-      "venue": "올림픽공원 올림픽홀",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-02 ~ 2027-01-03",
-      "exclusive": true,
-      "cast": "서은광",
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-09T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-11T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "nol:16079",
-      "source": "nol",
-      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016788",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016788_p.gif",
-      "venue": "고척스카이돔",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-01 ~ 2027-01-02",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 페이지 선예매",
-          "at": "2026-12-07T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 선예매",
-          "at": "2026-12-08T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-02T04:19:31.932Z"
-    },
-    {
-      "id": "nol:16109",
-      "source": "nol",
-      "title": "2026 소수빈 단독공연 〈늘 그래왔던 것처럼 앞으로도〉 in 부산",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017503",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017503_p.gif",
-      "venue": "소향씨어터 우리은행홀",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-02 ~ 2027-01-03",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T14:05:35.359Z"
-    },
     {
       "id": "melon:13446",
       "source": "melon",
@@ -471,6 +324,33 @@
       "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
+      "id": "nol:16105",
+      "source": "nol",
+      "title": "2027 서은광 콘서트 〈LIGHTS ON〉 in Seoul",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017443",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017443_p.gif",
+      "venue": "올림픽공원 올림픽홀",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-02 ~ 2027-01-03",
+      "exclusive": true,
+      "cast": "서은광",
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-09T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-04T05:31:15.725Z"
+    },
+    {
       "id": "melon:13461",
       "source": "melon",
       "title": "로맨틱펀치 단독공연 118번째 로맨틱파티-서울",
@@ -491,6 +371,28 @@
         }
       ],
       "firstSeen": "2026-12-08T22:19:58.574Z"
+    },
+    {
+      "id": "nol:16143",
+      "source": "nol",
+      "title": "2027 변진섭 전국투어 콘서트 변천사 시즌 2.7 : 타임머신-천안",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017655",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017655_p.gif",
+      "venue": "천안시청 봉서홀",
+      "region": "충남",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-03-06",
+      "exclusive": false,
+      "cast": "-출연:변진섭<br>-제작진:좋은친구들",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T09:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-09T22:23:47.380Z"
     },
     {
       "id": "nol:16119",
