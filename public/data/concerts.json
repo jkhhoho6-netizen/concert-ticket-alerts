@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T22:23:47.380Z",
+  "updatedAt": "2026-12-10T10:46:53.977Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 17,
-      "checkedAt": "2026-12-09T22:23:47.380Z"
+      "checkedAt": "2026-12-10T10:46:53.977Z"
     },
     "melon": {
       "ok": false,
@@ -15,116 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "melon:13446",
-      "source": "melon",
-      "title": "숲세권 라이브 : 임영민 단독 공연 〈Holly〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13446",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120411042623e278e7-56e2-4d7d-9fe5-a2e3d69c70c8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-09T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13455",
-      "source": "melon",
-      "title": "해서웨이 새해 단독공연 [Departure] : 부산",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13455",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261207112701416a6fd5-0794-4de8-9f5d-521215f991c2.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-09T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T22:19:58.574Z"
-    },
-    {
-      "id": "melon:13457",
-      "source": "melon",
-      "title": "Bump2Soul Live in Busan",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13457",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120710310751e0eb46-36bd-4c19-a720-bc4b01a80250.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-09T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T22:19:58.574Z"
-    },
-    {
-      "id": "nol:16140",
-      "source": "nol",
-      "title": "2026 방민아 첫 단독 팬미팅 〈민아 방〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017557",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017557_p.gif",
-      "venue": "구름아래소극장",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2026-12-23",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-10T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-09T07:05:59.104Z"
-    },
-    {
-      "id": "nol:16089",
-      "source": "nol",
-      "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 성남",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017409",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017409_p.gif",
-      "venue": "성남아트센터 오페라하우스",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-02-20 ~ 2027-02-21",
-      "exclusive": false,
-      "cast": "손태진",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-10T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-03T04:15:36.240Z"
-    },
     {
       "id": "melon:13454",
       "source": "melon",
@@ -324,6 +214,28 @@
       "firstSeen": "2026-12-04T05:31:15.725Z"
     },
     {
+      "id": "nol:16145",
+      "source": "nol",
+      "title": "2026 하성운 팬미팅 ‘See you Again’",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017641",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017641_p.gif",
+      "venue": "블루스퀘어 우리WON뱅킹홀",
+      "region": "서울",
+      "genre": "콘서트 - 팬미팅",
+      "showDates": "2026-12-27",
+      "exclusive": true,
+      "cast": "출연: 하성운",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-10T10:46:53.977Z"
+    },
+    {
       "id": "nol:16105",
       "source": "nol",
       "title": "2027 서은광 콘서트 〈LIGHTS ON〉 in Seoul",
@@ -371,6 +283,28 @@
         }
       ],
       "firstSeen": "2026-12-08T22:19:58.574Z"
+    },
+    {
+      "id": "nol:16146",
+      "source": "nol",
+      "title": "2027 변진섭 전국투어 콘서트 변천사 시즌 2.7 : 타임머신-이천",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017652",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017652_p.gif",
+      "venue": "이천 아트홀",
+      "region": "경기",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-05-01",
+      "exclusive": false,
+      "cast": "출연: 변진섭<br>제작진: 좋은친구들",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T09:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-10T10:46:53.977Z"
     },
     {
       "id": "nol:16143",
