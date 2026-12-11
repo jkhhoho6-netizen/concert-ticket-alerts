@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T10:46:53.977Z",
+  "updatedAt": "2026-12-11T04:20:20.053Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 17,
-      "checkedAt": "2026-12-10T10:46:53.977Z"
+      "checkedAt": "2026-12-11T04:20:20.053Z"
     },
     "melon": {
       "ok": false,
@@ -15,94 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "melon:13454",
-      "source": "melon",
-      "title": "숲세권 라이브 : 김연지 팬미팅 〈은목서〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13454",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026120410430301c08e1c-9120-4c33-bc0f-391ffc49ab88.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-10T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T22:19:58.574Z"
-    },
-    {
-      "id": "nol:16127",
-      "source": "nol",
-      "title": "장범준 겨울 공연 〈나의 정원〉 - 세종",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017565",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017565_p.gif",
-      "venue": "세종문화예술회관",
-      "region": "세종",
-      "genre": "콘서트",
-      "showDates": "2027-02-20",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-10T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-07T10:29:39.392Z"
-    },
-    {
-      "id": "melon:13440",
-      "source": "melon",
-      "title": "Hi-Fi Un!corn LIVE 2027 ‘TURN THE PAGE’ : 롤링32주년 기념공연",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13440",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261202115546ae6381b0-dbe1-409e-9be9-027b84747dea.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-10T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T05:31:15.725Z"
-    },
-    {
-      "id": "melon:13451",
-      "source": "melon",
-      "title": "KESSOKUBAND ASIA TOUR 2027 “To Asia.”",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261204152704e0f47b74-6372-4a44-8373-ed66ebc879f3.png/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-10T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-04T14:05:35.359Z"
-    },
     {
       "id": "nol:16108",
       "source": "nol",
@@ -626,6 +538,28 @@
         }
       ],
       "firstSeen": "2026-11-20T17:59:06.110Z"
+    },
+    {
+      "id": "nol:16149",
+      "source": "nol",
+      "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017508",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017508_p.gif",
+      "venue": "고양아람누리 아람극장",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-02-27 ~ 2027-02-28",
+      "exclusive": false,
+      "cast": "손태진",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-17T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-11T04:20:20.053Z"
     },
     {
       "id": "nol:16115",
