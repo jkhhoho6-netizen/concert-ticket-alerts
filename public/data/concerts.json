@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-11T21:21:46.391Z",
+  "updatedAt": "2026-12-12T11:28:38.006Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 16,
-      "checkedAt": "2026-12-11T21:21:46.391Z"
+      "checkedAt": "2026-12-12T11:28:38.006Z"
     },
     "melon": {
       "ok": true,
       "count": 28,
-      "checkedAt": "2026-12-11T21:21:46.391Z"
+      "checkedAt": "2026-12-12T11:28:38.006Z"
     }
   },
   "items": [
@@ -429,28 +429,6 @@
       "firstSeen": "2026-12-08T22:19:58.574Z"
     },
     {
-      "id": "nol:16132",
-      "source": "nol",
-      "title": "2027 진성 단독 토크콘서트 ＂진성쑈＂-진주",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017442",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017442_p.gif",
-      "venue": "경남문화예술회관",
-      "region": "경남",
-      "genre": "콘서트 - 포크/트로트",
-      "showDates": "2027-01-30",
-      "exclusive": false,
-      "cast": "출연가수: 진성<br>특별게스트: 나상도",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-16T13:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T10:50:26.369Z"
-    },
-    {
       "id": "nol:16160",
       "source": "nol",
       "title": "[성남] 안성훈 ＆ 진해성 콘서트 〈투맨쇼〉",
@@ -721,6 +699,28 @@
         }
       ],
       "firstSeen": "2026-12-11T21:21:46.391Z"
+    },
+    {
+      "id": "nol:16132",
+      "source": "nol",
+      "title": "2027 진성 단독 토크콘서트 ＂진성쑈＂-진주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017442",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017442_p.gif",
+      "venue": "경남문화예술회관",
+      "region": "경남",
+      "genre": "콘서트 - 포크/트로트",
+      "showDates": "2027-01-30",
+      "exclusive": false,
+      "cast": "출연가수: 진성<br>특별게스트: 나상도",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T13:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-08T10:50:26.369Z"
     },
     {
       "id": "melon:13413",
