@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T02:12:57.175Z",
+  "updatedAt": "2026-12-16T13:43:16.366Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 13,
-      "checkedAt": "2026-12-16T02:12:57.175Z"
+      "count": 15,
+      "checkedAt": "2026-12-16T13:43:16.366Z"
     },
     "melon": {
       "ok": false,
@@ -15,28 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "nol:16160",
-      "source": "nol",
-      "title": "[성남] 안성훈 ＆ 진해성 콘서트 〈투맨쇼〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017702",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017702_p.gif",
-      "venue": "성남아트센터 오페라하우스",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-02-13",
-      "exclusive": false,
-      "cast": "안성훈, 진해성",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-16T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-11T21:21:46.391Z"
-    },
     {
       "id": "melon:13498",
       "source": "melon",
@@ -87,38 +65,6 @@
       "firstSeen": "2026-12-11T21:21:46.391Z"
     },
     {
-      "id": "nol:16133",
-      "source": "nol",
-      "title": "［Play＆Stay］EVAN FAN LIVE ＇EVERLASTING＇IN KOREA + Hotels",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016980",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016980_p.gif",
-      "venue": "네이버 아레나 앳 인스파이어",
-      "region": "인천",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 멤버십 선구매",
-          "at": "2026-12-15T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 멤버십 선구매",
-          "at": "2026-12-16T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-17T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T10:50:26.369Z"
-    },
-    {
       "id": "melon:13482",
       "source": "melon",
       "title": "숲세권 라이브 : 서기 팬미팅 〈서기의 겸울숲, 온기〉",
@@ -163,97 +109,6 @@
       "firstSeen": "2026-12-08T22:19:58.574Z"
     },
     {
-      "id": "nol:16071",
-      "source": "nol",
-      "title": "EVAN FAN LIVE ‘EVERLASTING’ IN KOREA",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016904",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016904_p.gif",
-      "venue": "네이버 아레나 앳 인스파이어",
-      "region": "인천",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 페이지 선예매",
-          "at": "2026-12-15T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 선예매",
-          "at": "2026-12-16T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-17T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-01T06:51:21.019Z"
-    },
-    {
-      "id": "melon:13340",
-      "source": "melon",
-      "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261210135212fd48d555-9222-4d9e-bb10-9b49b6343ff1.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매 1차",
-          "at": "2026-12-16T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "선예매 2차",
-          "at": "2026-12-17T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-11-20T17:59:06.110Z"
-    },
-    {
-      "id": "melon:13481",
-      "source": "melon",
-      "title": "KWANGMIN 2027 Solo Concert [We on the moon]",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13481",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261210113317b4d88a4d-974f-43a9-9cf6-1b01619eff17.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매",
-          "at": "2026-12-16T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-17T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-14T08:14:55.435Z"
-    },
-    {
       "id": "nol:16168",
       "source": "nol",
       "title": "THE GREATEST: 전율 소향 X 김기태 - 울산",
@@ -296,6 +151,28 @@
         }
       ],
       "firstSeen": "2026-12-14T08:14:55.435Z"
+    },
+    {
+      "id": "nol:16206",
+      "source": "nol",
+      "title": "아샤트리 세번째 단독 콘서트 신년회 2027",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017676",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017676_p.gif",
+      "venue": "홍대 롤링홀",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-16 ~ 2027-01-17",
+      "exclusive": false,
+      "cast": "출연: 아샤트리<br>게스트: 임재현, 주호",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-17T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-16T13:43:16.366Z"
     },
     {
       "id": "nol:16150",
@@ -389,6 +266,129 @@
         }
       ],
       "firstSeen": "2026-12-11T04:20:20.053Z"
+    },
+    {
+      "id": "nol:16133",
+      "source": "nol",
+      "title": "［Play＆Stay］EVAN FAN LIVE ＇EVERLASTING＇IN KOREA + Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016980",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016980_p.gif",
+      "venue": "네이버 아레나 앳 인스파이어",
+      "region": "인천",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 멤버십 선구매",
+          "at": "2026-12-15T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 멤버십 선구매",
+          "at": "2026-12-16T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-17T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-08T10:50:26.369Z"
+    },
+    {
+      "id": "nol:16071",
+      "source": "nol",
+      "title": "EVAN FAN LIVE ‘EVERLASTING’ IN KOREA",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016904",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016904_p.gif",
+      "venue": "네이버 아레나 앳 인스파이어",
+      "region": "인천",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 페이지 선예매",
+          "at": "2026-12-15T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 선예매",
+          "at": "2026-12-16T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-17T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-01T06:51:21.019Z"
+    },
+    {
+      "id": "melon:13340",
+      "source": "melon",
+      "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261210135212fd48d555-9222-4d9e-bb10-9b49b6343ff1.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매 1차",
+          "at": "2026-12-16T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "선예매 2차",
+          "at": "2026-12-17T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-11-20T17:59:06.110Z"
+    },
+    {
+      "id": "melon:13481",
+      "source": "melon",
+      "title": "KWANGMIN 2027 Solo Concert [We on the moon]",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13481",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261210113317b4d88a4d-974f-43a9-9cf6-1b01619eff17.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매",
+          "at": "2026-12-16T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-17T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-14T08:14:55.435Z"
     },
     {
       "id": "melon:13483",
@@ -489,6 +489,28 @@
       "firstSeen": "2026-12-11T21:21:46.391Z"
     },
     {
+      "id": "nol:16207",
+      "source": "nol",
+      "title": "RAPBEAT 2027",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26016256",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016256_p.gif",
+      "venue": "문화비축기지",
+      "region": "서울",
+      "genre": "콘서트 - 페스티벌",
+      "showDates": "2027-04-09 ~ 2027-04-11",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-18T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-16T13:43:16.366Z"
+    },
+    {
       "id": "nol:16173",
       "source": "nol",
       "title": "2027 영훈 팬미팅 〈NOT GOODBYE, GOOD 밤〉",
@@ -509,6 +531,38 @@
         }
       ],
       "firstSeen": "2026-12-15T05:37:47.708Z"
+    },
+    {
+      "id": "nol:16195",
+      "source": "nol",
+      "title": "[Play＆Stay]JEONGHAN X JOSHUA JOURNEY INTO [DREAMING ]- BUSAN + Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017354",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017354_p.gif",
+      "venue": "벡스코 제1전시장",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 멤버십 선구매",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 멤버십 선구매",
+          "at": "2026-12-21T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-16T13:43:16.366Z"
     },
     {
       "id": "nol:16115",
