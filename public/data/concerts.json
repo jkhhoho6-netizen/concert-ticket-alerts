@@ -1,85 +1,20 @@
 {
-  "updatedAt": "2026-12-17T02:46:06.025Z",
+  "updatedAt": "2026-12-17T09:39:04.595Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 17,
-      "checkedAt": "2026-12-17T02:46:06.025Z"
+      "count": 16,
+      "checkedAt": "2026-12-17T09:39:04.595Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 33,
-      "checkedAt": "2026-12-17T02:46:06.025Z"
+      "checkedAt": "2026-12-17T02:46:06.025Z",
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
-    {
-      "id": "nol:16166",
-      "source": "nol",
-      "title": "2027 홍지윤 단독 콘서트 ‘복 띄워라’",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017757",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017757_p.gif",
-      "venue": "NOL 씨어터 대학로 우리카드홀",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": "홍지윤",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-17T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-14T08:14:55.435Z"
-    },
-    {
-      "id": "nol:16206",
-      "source": "nol",
-      "title": "아샤트리 세번째 단독 콘서트 신년회 2027",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017676",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017676_p.gif",
-      "venue": "홍대 롤링홀",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-16 ~ 2027-01-17",
-      "exclusive": false,
-      "cast": "출연: 아샤트리<br>게스트: 임재현, 주호",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-17T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T13:43:16.366Z"
-    },
-    {
-      "id": "nol:16150",
-      "source": "nol",
-      "title": "kanekoayano Live in Seoul 2027",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017705",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017705_p.gif",
-      "venue": "무신사개러지",
-      "region": "서울",
-      "genre": "콘서트 - 내한공연",
-      "showDates": "2027-01-27",
-      "exclusive": false,
-      "cast": "kanekoayano",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-17T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-11T21:21:46.391Z"
-    },
     {
       "id": "melon:13497",
       "source": "melon",
@@ -713,6 +648,28 @@
       "firstSeen": "2026-12-17T02:46:06.025Z"
     },
     {
+      "id": "nol:16216",
+      "source": "nol",
+      "title": "2027 LEE YOUNGJI WORLD TOUR 〈2.0〉 IN SEOUL ENCORE",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017887",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017887_p.gif",
+      "venue": "올림픽공원 올림픽홀",
+      "region": "서울",
+      "genre": "콘서트 - 랩/힙합",
+      "showDates": "2027-02-13 ~ 2027-02-14",
+      "exclusive": false,
+      "cast": "- 출연 : 이영지",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-22T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-17T09:39:04.595Z"
+    },
+    {
       "id": "melon:13503",
       "source": "melon",
       "title": "히미츠 단독 콘서트 ‘HAPPY NEW DISCO’ : 롤링 32주년 기념공연",
@@ -777,6 +734,28 @@
         }
       ],
       "firstSeen": "2026-12-08T10:50:26.369Z"
+    },
+    {
+      "id": "nol:16212",
+      "source": "nol",
+      "title": "이현님 LIVE 〈공백지〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017753",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017753_p.gif",
+      "venue": "구름아래소극장",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-23",
+      "exclusive": false,
+      "cast": "이현님",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-17T09:39:04.595Z"
     },
     {
       "id": "melon:13413",
