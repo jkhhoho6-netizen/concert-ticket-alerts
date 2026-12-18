@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T00:27:18.871Z",
+  "updatedAt": "2026-12-18T05:51:51.703Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 13,
-      "checkedAt": "2026-12-18T00:27:18.871Z"
+      "count": 14,
+      "checkedAt": "2026-12-18T05:51:51.703Z"
     },
     "melon": {
       "ok": false,
@@ -15,55 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "nol:16210",
-      "source": "nol",
-      "title": "언더스코어스 첫 내한공연",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017828",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017828_p.gif",
-      "venue": "무신사 개러지",
-      "region": "서울",
-      "genre": "콘서트 - 내한공연",
-      "showDates": "2027-02-12",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "아티스트 선예매",
-          "at": "2026-12-18T10:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-21T10:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T02:46:06.025Z"
-    },
-    {
-      "id": "nol:16163",
-      "source": "nol",
-      "title": "탁재훈쇼-탁월한쇼맨 - 대구",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017743",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017743_p.gif",
-      "venue": "대구 엑스코 컨벤션홀",
-      "region": "대구",
-      "genre": "콘서트",
-      "showDates": "2027-02-13",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-18T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-14T08:14:55.435Z"
-    },
     {
       "id": "melon:13514",
       "source": "melon",
@@ -325,6 +276,33 @@
         }
       ],
       "firstSeen": "2026-12-07T10:29:39.392Z"
+    },
+    {
+      "id": "nol:16210",
+      "source": "nol",
+      "title": "언더스코어스 첫 내한공연",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017828",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017828_p.gif",
+      "venue": "무신사 개러지",
+      "region": "서울",
+      "genre": "콘서트 - 내한공연",
+      "showDates": "2027-02-12",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "아티스트 선예매",
+          "at": "2026-12-18T10:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-21T10:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-17T02:46:06.025Z"
     },
     {
       "id": "nol:16176",
@@ -599,6 +577,50 @@
         }
       ],
       "firstSeen": "2026-12-08T10:50:26.369Z"
+    },
+    {
+      "id": "nol:16226",
+      "source": "nol",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 군포",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017884",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017884_p.gif",
+      "venue": "군포문화예술회관 수리홀",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-03-13",
+      "exclusive": false,
+      "cast": "김장훈",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T05:51:51.703Z"
+    },
+    {
+      "id": "nol:16230",
+      "source": "nol",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 진주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017924",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017924_p.gif",
+      "venue": "경남문화예술회관",
+      "region": "경남",
+      "genre": "콘서트",
+      "showDates": "2027-03-21",
+      "exclusive": false,
+      "cast": "김장훈",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T05:51:51.703Z"
     },
     {
       "id": "nol:16212",
