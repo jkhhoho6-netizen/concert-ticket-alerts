@@ -1,17 +1,16 @@
 {
-  "updatedAt": "2026-12-18T05:51:51.703Z",
+  "updatedAt": "2026-12-18T12:31:50.208Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 14,
-      "checkedAt": "2026-12-18T05:51:51.703Z"
+      "count": 13,
+      "checkedAt": "2026-12-18T12:31:50.208Z"
     },
     "melon": {
-      "ok": false,
-      "count": 33,
-      "checkedAt": "2026-12-17T16:28:47.941Z",
-      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
+      "ok": true,
+      "count": 36,
+      "checkedAt": "2026-12-18T12:31:50.208Z"
     }
   },
   "items": [
@@ -38,34 +37,12 @@
       "firstSeen": "2026-12-16T22:09:37.943Z"
     },
     {
-      "id": "nol:16153",
-      "source": "nol",
-      "title": "78LIVE - 지수연",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017698",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017698_p.gif",
-      "venue": "엠피엠지 2층 LOUNGE M.",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-14",
-      "exclusive": true,
-      "cast": "지수연",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-18T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-11T21:21:46.391Z"
-    },
-    {
       "id": "melon:13492",
       "source": "melon",
       "title": "홀로라이브 콘서트 “Our New Symphony” in Seoul",
       "round": null,
       "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261211170217ca6134f2-0195-46c5-8c7e-9925b3f10081.png/melon/resize/160x225/strip/true",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612181801118974d275-1097-48e5-a319-119c3ea7916c.png/melon/resize/160x225/strip/true",
       "venue": null,
       "region": null,
       "genre": null,
@@ -102,50 +79,6 @@
         }
       ],
       "firstSeen": "2026-12-17T16:28:47.941Z"
-    },
-    {
-      "id": "nol:16207",
-      "source": "nol",
-      "title": "RAPBEAT 2027",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26016256",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016256_p.gif",
-      "venue": "문화비축기지",
-      "region": "서울",
-      "genre": "콘서트 - 페스티벌",
-      "showDates": "2027-04-09 ~ 2027-04-11",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-18T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T13:43:16.366Z"
-    },
-    {
-      "id": "nol:16173",
-      "source": "nol",
-      "title": "2027 영훈 팬미팅 〈NOT GOODBYE, GOOD 밤〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017787",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017787_p.gif",
-      "venue": "블루스퀘어 우리WON뱅킹홀",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-16",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-18T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-15T05:37:47.708Z"
     },
     {
       "id": "melon:13521",
@@ -197,7 +130,7 @@
       "title": "WONDER ATTACK DEBUT SHOWCASE ‘DEAR TOMORROW’",
       "round": null,
       "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13512",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261215100637a34e487d-9de3-43e0-af94-9a548eb8685f.jpg/melon/resize/160x225/strip/true",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612181750561909b19a-2bfb-49b4-a4b4-d103f72c5cdb.jpg/melon/resize/160x225/strip/true",
       "venue": null,
       "region": null,
       "genre": null,
@@ -212,70 +145,6 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
-    {
-      "id": "nol:16195",
-      "source": "nol",
-      "title": "[Play＆Stay]JEONGHAN X JOSHUA JOURNEY INTO [DREAMING ]- BUSAN + Hotels",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017354",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017354_p.gif",
-      "venue": "벡스코 제1전시장",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 멤버십 선구매",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 멤버십 선구매",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T13:43:16.366Z"
-    },
-    {
-      "id": "nol:16115",
-      "source": "nol",
-      "title": "JEONGHAN X JOSHUA JOURNEY INTO[DREAMING]- BUSAN",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017337",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
-      "venue": "벡스코 제1전시장 ",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": "JEONGHAN X JOSHUA",
-      "opens": [
-        {
-          "label": "국내 페이지 멤버십 선예매",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 멤버십 선예매",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-07T10:29:39.392Z"
     },
     {
       "id": "nol:16210",
@@ -303,6 +172,28 @@
         }
       ],
       "firstSeen": "2026-12-17T02:46:06.025Z"
+    },
+    {
+      "id": "nol:16227",
+      "source": "nol",
+      "title": "[2차 얼리버드] Hey : Day 2027 COUNTDOWN PARTY",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017196",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017196_p.gif",
+      "venue": "문화비축기지 T2 실내공연장",
+      "region": "서울",
+      "genre": "콘서트 - 랩/힙합",
+      "showDates": "2026-12-31 ~ 2027-01-01",
+      "exclusive": false,
+      "cast": "제네더질라, 노선, 노엘, 루피<br>",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-21T12:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
     },
     {
       "id": "nol:16176",
@@ -359,6 +250,38 @@
       "firstSeen": "2026-12-11T21:21:46.391Z"
     },
     {
+      "id": "nol:16195",
+      "source": "nol",
+      "title": "[Play＆Stay]JEONGHAN X JOSHUA JOURNEY INTO [DREAMING ]- BUSAN + Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017354",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017354_p.gif",
+      "venue": "벡스코 제1전시장",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 멤버십 선구매",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 멤버십 선구매",
+          "at": "2026-12-21T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-16T13:43:16.366Z"
+    },
+    {
       "id": "melon:13496",
       "source": "melon",
       "title": "HANBIN KIM 5th Solo Concert ‘Take Five’ : 롤링 32주년 기념공연",
@@ -379,6 +302,38 @@
         }
       ],
       "firstSeen": "2026-12-14T08:14:55.435Z"
+    },
+    {
+      "id": "nol:16115",
+      "source": "nol",
+      "title": "JEONGHAN X JOSHUA JOURNEY INTO[DREAMING]- BUSAN",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017337",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
+      "venue": "벡스코 제1전시장 ",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": "JEONGHAN X JOSHUA",
+      "opens": [
+        {
+          "label": "국내 페이지 멤버십 선예매",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 멤버십 선예매",
+          "at": "2026-12-21T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
     },
     {
       "id": "melon:13499",
@@ -467,6 +422,28 @@
         }
       ],
       "firstSeen": "2026-12-17T02:46:06.025Z"
+    },
+    {
+      "id": "melon:13525",
+      "source": "melon",
+      "title": "마술사 유호진 프로젝트 “HUNDRED FINGERS”",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13525",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612171416392164ec6a-eca3-4961-b614-5fb2adbd6661.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-22T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
     },
     {
       "id": "nol:16216",
@@ -623,6 +600,28 @@
       "firstSeen": "2026-12-18T05:51:51.703Z"
     },
     {
+      "id": "nol:16231",
+      "source": "nol",
+      "title": "LODIENTA IN JAPAN : Rising 〈YOUNITE〉 ~CONNECTING FLIGHT~",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017926",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017926_p.gif",
+      "venue": "森のホール21(모리노홀21) - 도쿄 지바현",
+      "region": "기타",
+      "genre": "콘서트",
+      "showDates": "2027-02-21",
+      "exclusive": false,
+      "cast": " YOUNITE",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
+    },
+    {
       "id": "nol:16212",
       "source": "nol",
       "title": "이현님 LIVE 〈공백지〉",
@@ -711,6 +710,28 @@
       "firstSeen": "2026-12-17T16:28:47.941Z"
     },
     {
+      "id": "melon:13527",
+      "source": "melon",
+      "title": "현대카드 Curated 111 새해맞이 쿵쿵쿵",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13527",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261218083221adf441ec-9c6a-4799-b3b2-57e8a26333c8.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
+    },
+    {
       "id": "melon:13511",
       "source": "melon",
       "title": "Bite Us! : 롤링32주년 기념공연",
@@ -753,6 +774,28 @@
         }
       ],
       "firstSeen": "2026-12-17T16:28:47.941Z"
+    },
+    {
+      "id": "melon:13526",
+      "source": "melon",
+      "title": "숲세권 라이브 : 오아 단독 공연 〈달맞이꽃〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13526",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612171535296bf1df54-c2a8-451b-8449-af24c521df90.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-24T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
     },
     {
       "id": "melon:13505",
