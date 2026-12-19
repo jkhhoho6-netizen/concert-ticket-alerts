@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-18T17:52:00.704Z",
+  "updatedAt": "2026-12-19T13:08:11.005Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 13,
-      "checkedAt": "2026-12-18T17:52:00.704Z"
+      "checkedAt": "2026-12-19T13:08:11.005Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 29,
-      "checkedAt": "2026-12-18T17:52:00.704Z"
+      "checkedAt": "2026-12-18T17:52:00.704Z",
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
