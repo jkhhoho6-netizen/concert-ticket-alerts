@@ -1,41 +1,19 @@
 {
-  "updatedAt": "2026-12-21T02:36:50.946Z",
+  "updatedAt": "2026-12-21T09:40:29.466Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 13,
-      "checkedAt": "2026-12-21T02:36:50.946Z"
+      "count": 16,
+      "checkedAt": "2026-12-21T09:40:29.466Z"
     },
     "melon": {
       "ok": true,
       "count": 31,
-      "checkedAt": "2026-12-21T02:36:50.946Z"
+      "checkedAt": "2026-12-21T09:40:29.466Z"
     }
   },
   "items": [
-    {
-      "id": "nol:16227",
-      "source": "nol",
-      "title": "[2차 얼리버드] Hey : Day 2027 COUNTDOWN PARTY",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017196",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017196_p.gif",
-      "venue": "문화비축기지 T2 실내공연장",
-      "region": "서울",
-      "genre": "콘서트 - 랩/힙합",
-      "showDates": "2026-12-31 ~ 2027-01-01",
-      "exclusive": false,
-      "cast": "제네더질라, 노선, 노엘, 루피<br>",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-21T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T12:31:50.208Z"
-    },
     {
       "id": "nol:16176",
       "source": "nol",
@@ -463,6 +441,28 @@
       "firstSeen": "2026-12-18T05:51:51.703Z"
     },
     {
+      "id": "nol:16241",
+      "source": "nol",
+      "title": "2027 성시경 공식 팬클럽 [PURPLEOCEAN KOREA]",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017973",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017973_p.gif",
+      "venue": "해당없음",
+      "region": "서울",
+      "genre": "콘서트 - 팬클럽",
+      "showDates": "2026-12-23 ~ 2027-01-06",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T17:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-21T09:40:29.466Z"
+    },
+    {
       "id": "nol:16231",
       "source": "nol",
       "title": "LODIENTA IN JAPAN : Rising 〈YOUNITE〉 ~CONNECTING FLIGHT~",
@@ -637,6 +637,72 @@
         }
       ],
       "firstSeen": "2026-12-21T02:36:50.946Z"
+    },
+    {
+      "id": "nol:16235",
+      "source": "nol",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 경기광주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017928",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017928_p.gif",
+      "venue": "광주시문화예술의전당 남한산성홀",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-03-28",
+      "exclusive": false,
+      "cast": "김장훈",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-24T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-21T09:40:29.466Z"
+    },
+    {
+      "id": "nol:16240",
+      "source": "nol",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 수원",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017974",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017974_p.gif",
+      "venue": "경기아트센터 대극장",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-04-18",
+      "exclusive": false,
+      "cast": "김장훈",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-24T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-21T09:40:29.466Z"
+    },
+    {
+      "id": "nol:16234",
+      "source": "nol",
+      "title": "THE GREATEST : 전율 소향 X 김기태 - 수원",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017940",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017940_p.gif",
+      "venue": "경기아트센터 대극장",
+      "region": "경기",
+      "genre": "콘서트",
+      "showDates": "2027-04-17",
+      "exclusive": false,
+      "cast": "소향, 김기태",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-24T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-21T09:40:29.466Z"
     },
     {
       "id": "melon:13522",
