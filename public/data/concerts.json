@@ -1,46 +1,19 @@
 {
-  "updatedAt": "2026-12-20T23:26:20.552Z",
+  "updatedAt": "2026-12-21T02:36:50.946Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 13,
-      "checkedAt": "2026-12-20T23:26:20.552Z"
+      "checkedAt": "2026-12-21T02:36:50.946Z"
     },
     "melon": {
       "ok": true,
-      "count": 29,
-      "checkedAt": "2026-12-20T23:26:20.552Z"
+      "count": 31,
+      "checkedAt": "2026-12-21T02:36:50.946Z"
     }
   },
   "items": [
-    {
-      "id": "nol:16210",
-      "source": "nol",
-      "title": "언더스코어스 첫 내한공연",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017828",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017828_p.gif",
-      "venue": "무신사 개러지",
-      "region": "서울",
-      "genre": "콘서트 - 내한공연",
-      "showDates": "2027-02-12",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "아티스트 선예매",
-          "at": "2026-12-18T10:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-21T10:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T02:46:06.025Z"
-    },
     {
       "id": "nol:16227",
       "source": "nol",
@@ -380,6 +353,28 @@
       "firstSeen": "2026-12-16T22:09:37.943Z"
     },
     {
+      "id": "melon:13529",
+      "source": "melon",
+      "title": "UNBUTTON 2027 : 87DANCE",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13529",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121808573890694644-48a9-4180-9686-2c677d2f78a6.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-22T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-21T02:36:50.946Z"
+    },
+    {
       "id": "melon:13510",
       "source": "melon",
       "title": "제19회 서울재즈페스티벌 2027 블라인드",
@@ -578,6 +573,28 @@
       "firstSeen": "2026-12-17T16:28:47.941Z"
     },
     {
+      "id": "melon:13527",
+      "source": "melon",
+      "title": "현대카드 Curated 111 새해맞이 쿵쿵쿵",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13527",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261218083221adf441ec-9c6a-4799-b3b2-57e8a26333c8.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
+    },
+    {
       "id": "melon:13511",
       "source": "melon",
       "title": "Bite Us! : 롤링32주년 기념공연",
@@ -598,6 +615,28 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
+    },
+    {
+      "id": "nol:16232",
+      "source": "nol",
+      "title": "카피추 뮤직 토크 콘서트 : 천지창조 - 충주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017950",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017950_p.gif",
+      "venue": "호암예술관 ",
+      "region": "충북",
+      "genre": "콘서트 - Rock/메탈",
+      "showDates": "2027-01-31",
+      "exclusive": false,
+      "cast": "- 출연진 : 카피추",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-24T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-21T02:36:50.946Z"
     },
     {
       "id": "melon:13522",
