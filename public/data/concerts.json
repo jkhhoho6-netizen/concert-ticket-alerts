@@ -1,181 +1,19 @@
 {
-  "updatedAt": "2026-12-21T09:40:29.466Z",
+  "updatedAt": "2026-12-21T19:46:47.219Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 16,
-      "checkedAt": "2026-12-21T09:40:29.466Z"
+      "checkedAt": "2026-12-21T19:46:47.219Z"
     },
     "melon": {
       "ok": true,
-      "count": 31,
-      "checkedAt": "2026-12-21T09:40:29.466Z"
+      "count": 27,
+      "checkedAt": "2026-12-21T19:46:47.219Z"
     }
   },
   "items": [
-    {
-      "id": "nol:16176",
-      "source": "nol",
-      "title": "ALPHA DRIVE ONE 1ST ANNIVERSARY 〈ALLYZ BASECAMP〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017699",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017699_p.gif",
-      "venue": "코엑스아티움 우리은행홀",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-17",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-21T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "9999-12-31T23:59:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-15T05:37:47.708Z"
-    },
-    {
-      "id": "melon:13491",
-      "source": "melon",
-      "title": "DUANG GO ROUND FANSIGN EVENT IN KOREA",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13491",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261210174410aca2d692-2f50-4618-bb86-5eed0598e316.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈 1차",
-          "at": "2026-12-21T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈 2차",
-          "at": "2026-12-22T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-11T21:21:46.391Z"
-    },
-    {
-      "id": "nol:16195",
-      "source": "nol",
-      "title": "[Play＆Stay]JEONGHAN X JOSHUA JOURNEY INTO [DREAMING ]- BUSAN + Hotels",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017354",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017354_p.gif",
-      "venue": "벡스코 제1전시장",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 멤버십 선구매",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 멤버십 선구매",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T13:43:16.366Z"
-    },
-    {
-      "id": "melon:13496",
-      "source": "melon",
-      "title": "HANBIN KIM 5th Solo Concert ‘Take Five’ : 롤링 32주년 기념공연",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13496",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261211180015d05d06d0-895a-496e-a029-23ef11116765.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-14T08:14:55.435Z"
-    },
-    {
-      "id": "nol:16115",
-      "source": "nol",
-      "title": "JEONGHAN X JOSHUA JOURNEY INTO[DREAMING]- BUSAN",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017337",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
-      "venue": "벡스코 제1전시장 ",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": "JEONGHAN X JOSHUA",
-      "opens": [
-        {
-          "label": "국내 페이지 멤버십 선예매",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 멤버십 선예매",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-07T10:29:39.392Z"
-    },
-    {
-      "id": "melon:13499",
-      "source": "melon",
-      "title": "KOLLECTIVE, SEOUL 2027",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13499",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261214163820a762b862-2701-42ee-9230-36ef3d5fe21a.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-14T08:14:55.435Z"
-    },
     {
       "id": "melon:13504",
       "source": "melon",
@@ -529,6 +367,38 @@
       "firstSeen": "2026-11-27T09:01:19.267Z"
     },
     {
+      "id": "nol:16195",
+      "source": "nol",
+      "title": "[Play＆Stay]JEONGHAN X JOSHUA JOURNEY INTO [DREAMING ]- BUSAN + Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017354",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017354_p.gif",
+      "venue": "벡스코 제1전시장",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "국내 멤버십 선구매",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 멤버십 선구매",
+          "at": "2026-12-21T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-16T13:43:16.366Z"
+    },
+    {
       "id": "melon:13517",
       "source": "melon",
       "title": "2027 AHN HYO SEOP FANMEETING 〈In Orbit〉 in SEOUL",
@@ -573,28 +443,6 @@
       "firstSeen": "2026-12-17T16:28:47.941Z"
     },
     {
-      "id": "melon:13527",
-      "source": "melon",
-      "title": "현대카드 Curated 111 새해맞이 쿵쿵쿵",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13527",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261218083221adf441ec-9c6a-4799-b3b2-57e8a26333c8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T12:31:50.208Z"
-    },
-    {
       "id": "melon:13511",
       "source": "melon",
       "title": "Bite Us! : 롤링32주년 기념공연",
@@ -615,6 +463,38 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
+    },
+    {
+      "id": "nol:16115",
+      "source": "nol",
+      "title": "JEONGHAN X JOSHUA JOURNEY INTO[DREAMING]- BUSAN",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017337",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
+      "venue": "벡스코 제1전시장 ",
+      "region": "부산",
+      "genre": "콘서트",
+      "showDates": "2027-01-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": "JEONGHAN X JOSHUA",
+      "opens": [
+        {
+          "label": "국내 페이지 멤버십 선예매",
+          "at": "2026-12-18T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "글로벌 페이지 멤버십 선예매",
+          "at": "2026-12-21T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-07T10:29:39.392Z"
     },
     {
       "id": "nol:16232",
@@ -840,6 +720,33 @@
         }
       ],
       "firstSeen": "2026-10-19T08:51:52.912Z"
+    },
+    {
+      "id": "nol:16176",
+      "source": "nol",
+      "title": "ALPHA DRIVE ONE 1ST ANNIVERSARY 〈ALLYZ BASECAMP〉",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017699",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017699_p.gif",
+      "venue": "코엑스아티움 우리은행홀",
+      "region": "서울",
+      "genre": "콘서트 - 팬미팅",
+      "showDates": "2027-01-17",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-21T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "9999-12-31T23:59:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-15T05:37:47.708Z"
     }
   ]
 }
