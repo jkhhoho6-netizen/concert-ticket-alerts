@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T19:46:47.219Z",
+  "updatedAt": "2026-12-22T02:04:23.613Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 16,
-      "checkedAt": "2026-12-21T19:46:47.219Z"
+      "count": 14,
+      "checkedAt": "2026-12-22T02:04:23.613Z"
     },
     "melon": {
       "ok": true,
       "count": 27,
-      "checkedAt": "2026-12-21T19:46:47.219Z"
+      "checkedAt": "2026-12-22T02:04:23.613Z"
     }
   },
   "items": [
@@ -35,50 +35,6 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
-    {
-      "id": "nol:16211",
-      "source": "nol",
-      "title": "2027 김정민 전국투어 : 정민이형 콘서트 - 대전",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017886",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017886_p.gif",
-      "venue": "관저문예회관",
-      "region": "대전",
-      "genre": "콘서트 - Rock/메탈",
-      "showDates": "2027-03-06",
-      "exclusive": false,
-      "cast": "출연 : 김정민 ",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-22T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T02:46:06.025Z"
-    },
-    {
-      "id": "nol:16214",
-      "source": "nol",
-      "title": "2027 김종서 전국투어 콘서트 : 모두의 김종서 - 대전",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017889",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017889_p.gif",
-      "venue": "관저문예회관",
-      "region": "대전",
-      "genre": "콘서트 - Rock/메탈",
-      "showDates": "2027-03-06",
-      "exclusive": false,
-      "cast": "출연 : 김종서  ",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-22T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T02:46:06.025Z"
     },
     {
       "id": "melon:13525",
