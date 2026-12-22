@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-22T02:04:23.613Z",
+  "updatedAt": "2026-12-22T08:47:17.270Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 14,
-      "checkedAt": "2026-12-22T02:04:23.613Z"
+      "count": 16,
+      "checkedAt": "2026-12-22T08:47:17.270Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 27,
-      "checkedAt": "2026-12-22T02:04:23.613Z"
+      "checkedAt": "2026-12-22T02:04:23.613Z",
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
@@ -245,7 +246,7 @@
       "region": "서울",
       "genre": "콘서트 - 팬클럽",
       "showDates": "2026-12-23 ~ 2027-01-06",
-      "exclusive": false,
+      "exclusive": true,
       "cast": null,
       "opens": [
         {
@@ -541,6 +542,28 @@
       "firstSeen": "2026-12-21T09:40:29.466Z"
     },
     {
+      "id": "nol:16245",
+      "source": "nol",
+      "title": "2026-27 허각 전국투어 콘서트〈공연각: 사이〉in 서울 앵콜",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018002",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018002_p.gif",
+      "venue": "블루스퀘어 우리WON뱅킹홀",
+      "region": "서울",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-02-13 ~ 2027-02-14",
+      "exclusive": true,
+      "cast": "허각",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-24T17:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-22T08:47:17.270Z"
+    },
+    {
       "id": "melon:13522",
       "source": "melon",
       "title": "3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL-",
@@ -610,6 +633,28 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
+    },
+    {
+      "id": "nol:16233",
+      "source": "nol",
+      "title": "2027 진성 단독 토크콘서트 ＂진성쑈＂-안성",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017948",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017948_p.gif",
+      "venue": "안성맞춤홀 대공연장",
+      "region": "경기",
+      "genre": "콘서트 - 포크/트로트",
+      "showDates": "2027-02-13",
+      "exclusive": false,
+      "cast": "출연가수:진성<br>특별 게스트: 오유진",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-30T13:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-22T08:47:17.270Z"
     },
     {
       "id": "melon:12915",
