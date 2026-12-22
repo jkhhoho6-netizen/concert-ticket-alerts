@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T08:47:17.270Z",
+  "updatedAt": "2026-12-22T16:39:42.192Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 16,
-      "checkedAt": "2026-12-22T08:47:17.270Z"
+      "checkedAt": "2026-12-22T16:39:42.192Z"
     },
     "melon": {
       "ok": false,
@@ -15,28 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "melon:13504",
-      "source": "melon",
-      "title": "2027 〈피노키오〉 동행 콘서트 (부제: “우리 함께 부를까요?”)",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13504",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121513501919eed4bb-bd75-4551-b483-cc5a4fbb6357.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-22T09:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
     {
       "id": "melon:13525",
       "source": "melon",
@@ -58,28 +36,6 @@
         }
       ],
       "firstSeen": "2026-12-18T12:31:50.208Z"
-    },
-    {
-      "id": "nol:16216",
-      "source": "nol",
-      "title": "2027 LEE YOUNGJI WORLD TOUR 〈2.0〉 IN SEOUL ENCORE",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017887",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017887_p.gif",
-      "venue": "올림픽공원 올림픽홀",
-      "region": "서울",
-      "genre": "콘서트 - 랩/힙합",
-      "showDates": "2027-02-13 ~ 2027-02-14",
-      "exclusive": true,
-      "cast": "- 출연 : 이영지",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-22T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T09:39:04.595Z"
     },
     {
       "id": "melon:13523",
@@ -655,6 +611,28 @@
         }
       ],
       "firstSeen": "2026-12-22T08:47:17.270Z"
+    },
+    {
+      "id": "nol:16246",
+      "source": "nol",
+      "title": "SSCC2027 (SORAN SORANeR Conference Concert)",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018022",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018022_p.gif",
+      "venue": "구름아래소극장",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-16",
+      "exclusive": true,
+      "cast": "소란(SORAN)",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-04T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-22T16:39:42.192Z"
     },
     {
       "id": "melon:12915",
