@@ -1,108 +1,19 @@
 {
-  "updatedAt": "2026-12-22T16:39:42.192Z",
+  "updatedAt": "2026-12-22T21:53:44.231Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 16,
-      "checkedAt": "2026-12-22T16:39:42.192Z"
+      "checkedAt": "2026-12-22T21:53:44.231Z"
     },
     "melon": {
-      "ok": false,
-      "count": 27,
-      "checkedAt": "2026-12-22T02:04:23.613Z",
-      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
+      "ok": true,
+      "count": 24,
+      "checkedAt": "2026-12-22T21:53:44.231Z"
     }
   },
   "items": [
-    {
-      "id": "melon:13525",
-      "source": "melon",
-      "title": "마술사 유호진 프로젝트 “HUNDRED FINGERS”",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13525",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612171416392164ec6a-eca3-4961-b614-5fb2adbd6661.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-22T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T12:31:50.208Z"
-    },
-    {
-      "id": "melon:13523",
-      "source": "melon",
-      "title": "다다다 단독 공연 ‘Freddie Extended ver. 살아있음을 느끼는 순간’",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13523",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261217133338a656f313-5bd3-472d-a160-bf6a4be20db7.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-22T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T16:28:47.941Z"
-    },
-    {
-      "id": "melon:13503",
-      "source": "melon",
-      "title": "히미츠 단독 콘서트 ‘HAPPY NEW DISCO’ : 롤링 32주년 기념공연",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13503",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612141050598e9e3527-1cfa-4b22-becf-e38bbaa4d491.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-22T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
-    {
-      "id": "melon:13529",
-      "source": "melon",
-      "title": "UNBUTTON 2027 : 87DANCE",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13529",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121808573890694644-48a9-4180-9686-2c677d2f78a6.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-22T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-21T02:36:50.946Z"
-    },
     {
       "id": "melon:13510",
       "source": "melon",
@@ -317,7 +228,7 @@
       "title": "2027 AHN HYO SEOP FANMEETING 〈In Orbit〉 in SEOUL",
       "round": null,
       "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13517",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261216150857b6201d47-fff7-45b4-a087-dbc6354ac37a.jpg/melon/resize/160x225/strip/true",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261222160501e30203e1-b35e-4bef-a81a-7c09a19a0184.jpg/melon/resize/160x225/strip/true",
       "venue": null,
       "region": null,
       "genre": null,
@@ -354,6 +265,28 @@
         }
       ],
       "firstSeen": "2026-12-17T16:28:47.941Z"
+    },
+    {
+      "id": "melon:13527",
+      "source": "melon",
+      "title": "현대카드 Curated 111 새해맞이 쿵쿵쿵",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13527",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261218083221adf441ec-9c6a-4799-b3b2-57e8a26333c8.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-23T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-18T12:31:50.208Z"
     },
     {
       "id": "melon:13511",
@@ -562,6 +495,28 @@
         }
       ],
       "firstSeen": "2026-12-18T12:31:50.208Z"
+    },
+    {
+      "id": "melon:13534",
+      "source": "melon",
+      "title": "ORORA〈On My Way (Extended)〉LP 발매 기념 음감회 & 어쿠스틱 라이브",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13534",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612221737358eba780a-a059-4c6a-89aa-3bf1ea16478a.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-29T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-22T21:53:44.231Z"
     },
     {
       "id": "melon:13505",
