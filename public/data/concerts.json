@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-23T02:12:04.646Z",
+  "updatedAt": "2026-12-23T09:02:54.710Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 17,
-      "checkedAt": "2026-12-23T02:12:04.646Z"
+      "count": 14,
+      "checkedAt": "2026-12-23T09:02:54.710Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 24,
-      "checkedAt": "2026-12-23T02:12:04.646Z"
+      "checkedAt": "2026-12-23T02:12:04.646Z",
+      "error": "fetch failed"
     }
   },
   "items": [
@@ -35,116 +36,6 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
-    {
-      "id": "nol:16132",
-      "source": "nol",
-      "title": "2027 진성 단독 토크콘서트 ＂진성쑈＂-진주",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017442",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017442_p.gif",
-      "venue": "경남문화예술회관",
-      "region": "경남",
-      "genre": "콘서트 - 포크/트로트",
-      "showDates": "2027-01-30",
-      "exclusive": false,
-      "cast": "출연가수: 진성<br>특별게스트: 나상도",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T13:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-08T10:50:26.369Z"
-    },
-    {
-      "id": "nol:16226",
-      "source": "nol",
-      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 군포",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017884",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017884_p.gif",
-      "venue": "군포문화예술회관 수리홀",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-03-13",
-      "exclusive": false,
-      "cast": "김장훈",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T05:51:51.703Z"
-    },
-    {
-      "id": "nol:16230",
-      "source": "nol",
-      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 진주",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017924",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017924_p.gif",
-      "venue": "경남문화예술회관",
-      "region": "경남",
-      "genre": "콘서트",
-      "showDates": "2027-03-21",
-      "exclusive": false,
-      "cast": "김장훈",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T05:51:51.703Z"
-    },
-    {
-      "id": "nol:16241",
-      "source": "nol",
-      "title": "2027 성시경 공식 팬클럽 [PURPLEOCEAN KOREA]",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017973",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017973_p.gif",
-      "venue": "해당없음",
-      "region": "서울",
-      "genre": "콘서트 - 팬클럽",
-      "showDates": "2026-12-23 ~ 2027-01-06",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T17:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-21T09:40:29.466Z"
-    },
-    {
-      "id": "nol:16231",
-      "source": "nol",
-      "title": "LODIENTA IN JAPAN : Rising 〈YOUNITE〉 ~CONNECTING FLIGHT~",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017926",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017926_p.gif",
-      "venue": "森のホール21(모리노홀21) - 도쿄 지바현",
-      "region": "기타",
-      "genre": "콘서트",
-      "showDates": "2027-02-21",
-      "exclusive": false,
-      "cast": " YOUNITE",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T12:31:50.208Z"
     },
     {
       "id": "nol:16212",
@@ -519,6 +410,28 @@
       "firstSeen": "2026-12-23T02:12:04.646Z"
     },
     {
+      "id": "nol:16256",
+      "source": "nol",
+      "title": "김창옥 토크콘서트 시즌5 - 평택",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018057",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018057_p.gif",
+      "venue": "﻿평택아트센터 대공연장",
+      "region": "경기",
+      "genre": "콘서트 - 토크/강연",
+      "showDates": "2027-02-28",
+      "exclusive": false,
+      "cast": "﻿김창옥",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-29T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-23T09:02:54.710Z"
+    },
+    {
       "id": "melon:13534",
       "source": "melon",
       "title": "ORORA〈On My Way (Extended)〉LP 발매 기념 음감회 & 어쿠스틱 라이브",
@@ -539,6 +452,33 @@
         }
       ],
       "firstSeen": "2026-12-22T21:53:44.231Z"
+    },
+    {
+      "id": "nol:16252",
+      "source": "nol",
+      "title": "[Play＆Stay]2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL+Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017756",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017756_p.gif",
+      "venue": "고려대학교 화정체육관",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-02-05 ~ 2027-02-07",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-29T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-30T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-23T09:02:54.710Z"
     },
     {
       "id": "melon:13505",
