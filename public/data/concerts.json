@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T21:53:44.231Z",
+  "updatedAt": "2026-12-23T02:12:04.646Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 16,
-      "checkedAt": "2026-12-22T21:53:44.231Z"
+      "count": 17,
+      "checkedAt": "2026-12-23T02:12:04.646Z"
     },
     "melon": {
       "ok": true,
       "count": 24,
-      "checkedAt": "2026-12-22T21:53:44.231Z"
+      "checkedAt": "2026-12-23T02:12:04.646Z"
     }
   },
   "items": [
@@ -495,6 +495,28 @@
         }
       ],
       "firstSeen": "2026-12-18T12:31:50.208Z"
+    },
+    {
+      "id": "nol:16248",
+      "source": "nol",
+      "title": "이승환 콘서트 〈눈물의 역사〉-서울",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017873",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017873_p.gif",
+      "venue": "블루스퀘어 우리WON뱅킹홀",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-02-27 ~ 2027-03-01",
+      "exclusive": false,
+      "cast": "이승환",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-28T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-23T02:12:04.646Z"
     },
     {
       "id": "melon:13534",
