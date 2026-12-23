@@ -1,64 +1,20 @@
 {
-  "updatedAt": "2026-12-23T09:02:54.710Z",
+  "updatedAt": "2026-12-23T16:30:10.695Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 14,
-      "checkedAt": "2026-12-23T09:02:54.710Z"
+      "count": 11,
+      "checkedAt": "2026-12-23T16:30:10.695Z"
     },
     "melon": {
       "ok": false,
       "count": 24,
       "checkedAt": "2026-12-23T02:12:04.646Z",
-      "error": "fetch failed"
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
-    {
-      "id": "melon:13510",
-      "source": "melon",
-      "title": "제19회 서울재즈페스티벌 2027 블라인드",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13510",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261216104007750fdc3b-1565-4030-8282-8cccc6b5d1e8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-23T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
-    {
-      "id": "nol:16212",
-      "source": "nol",
-      "title": "이현님 LIVE 〈공백지〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017753",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017753_p.gif",
-      "venue": "구름아래소극장",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-01-23",
-      "exclusive": false,
-      "cast": "이현님",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T09:39:04.595Z"
-    },
     {
       "id": "melon:13413",
       "source": "melon",
@@ -80,38 +36,6 @@
         }
       ],
       "firstSeen": "2026-11-27T09:01:19.267Z"
-    },
-    {
-      "id": "nol:16195",
-      "source": "nol",
-      "title": "[Play＆Stay]JEONGHAN X JOSHUA JOURNEY INTO [DREAMING ]- BUSAN + Hotels",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017354",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017354_p.gif",
-      "venue": "벡스코 제1전시장",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "국내 멤버십 선구매",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 멤버십 선구매",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T13:43:16.366Z"
     },
     {
       "id": "melon:13517",
@@ -200,38 +124,6 @@
         }
       ],
       "firstSeen": "2026-12-16T22:09:37.943Z"
-    },
-    {
-      "id": "nol:16115",
-      "source": "nol",
-      "title": "JEONGHAN X JOSHUA JOURNEY INTO[DREAMING]- BUSAN",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017337",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017337_p.gif",
-      "venue": "벡스코 제1전시장 ",
-      "region": "부산",
-      "genre": "콘서트",
-      "showDates": "2027-01-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": "JEONGHAN X JOSHUA",
-      "opens": [
-        {
-          "label": "국내 페이지 멤버십 선예매",
-          "at": "2026-12-18T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "글로벌 페이지 멤버십 선예매",
-          "at": "2026-12-21T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-23T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-07T10:29:39.392Z"
     },
     {
       "id": "nol:16232",
