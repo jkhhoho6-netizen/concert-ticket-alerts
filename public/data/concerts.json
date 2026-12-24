@@ -1,108 +1,19 @@
 {
-  "updatedAt": "2026-12-24T16:24:20.522Z",
+  "updatedAt": "2026-12-24T21:28:23.487Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 11,
-      "checkedAt": "2026-12-24T16:24:20.522Z"
+      "checkedAt": "2026-12-24T21:28:23.487Z"
     },
     "melon": {
-      "ok": false,
-      "count": 32,
-      "checkedAt": "2026-12-24T08:44:21.844Z",
-      "error": "fetch failed"
+      "ok": true,
+      "count": 30,
+      "checkedAt": "2026-12-24T21:28:23.487Z"
     }
   },
   "items": [
-    {
-      "id": "melon:13545",
-      "source": "melon",
-      "title": "경이로운 금요일 : Melody Rush Week 토나리 × 일루반 × PNR",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13545",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122313533524c93489-0882-40cc-be5f-12dd047ffcca.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-24T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13544",
-      "source": "melon",
-      "title": "올해도, 안녕 2027 WUMUJI NEW YEAR LIVE",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13544",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261223124808b7fdf65d-352f-484b-8181-bdc91df6fb55.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-24T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13522",
-      "source": "melon",
-      "title": "3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL-",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13522",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026121616232795a4ea07-f9aa-4382-a753-dad9d4bc3d2c.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-24T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-17T16:28:47.941Z"
-    },
-    {
-      "id": "melon:13526",
-      "source": "melon",
-      "title": "숲세권 라이브 : 오아 단독 공연 〈달맞이꽃〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13526",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612171535296bf1df54-c2a8-451b-8449-af24c521df90.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-24T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-18T12:31:50.208Z"
-    },
     {
       "id": "melon:13549",
       "source": "melon",
@@ -190,6 +101,28 @@
         }
       ],
       "firstSeen": "2026-12-24T08:44:21.844Z"
+    },
+    {
+      "id": "melon:13552",
+      "source": "melon",
+      "title": "김민준 정규 1집 〈Everything Life Holds〉 쇼케이스",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13552",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122321072874b97f1a-c376-4c84-a7db-71c4b88b419a.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-28T12:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-24T21:28:23.487Z"
     },
     {
       "id": "nol:16273",
@@ -640,6 +573,33 @@
         }
       ],
       "firstSeen": "2026-12-22T16:39:42.192Z"
+    },
+    {
+      "id": "melon:13553",
+      "source": "melon",
+      "title": "2027 Hebi 1st CONCERT : PROLOGUE",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13553",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261223185756d639ad8b-bdf2-4216-8449-725c015cee90.png/melon/resize/160x225/strip/true",
+      "venue": "올림픽공원 올림픽홀",
+      "region": null,
+      "genre": null,
+      "showDates": "2027년 2월 27일(토) 오후 6시/ 28일 (일) 오후 5시",
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매",
+          "at": "2027-01-05T19:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-07T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-24T21:28:23.487Z"
     },
     {
       "id": "melon:12915",
