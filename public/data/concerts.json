@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T01:39:29.276Z",
+  "updatedAt": "2026-12-28T09:41:36.605Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 12,
-      "checkedAt": "2026-12-28T01:39:29.276Z"
+      "count": 13,
+      "checkedAt": "2026-12-28T09:41:36.605Z"
     },
     "melon": {
       "ok": true,
-      "count": 31,
-      "checkedAt": "2026-12-28T01:39:29.276Z"
+      "count": 33,
+      "checkedAt": "2026-12-28T09:41:36.605Z"
     }
   },
   "items": [
@@ -147,28 +147,6 @@
       "firstSeen": "2026-12-24T21:28:23.487Z"
     },
     {
-      "id": "nol:16273",
-      "source": "nol",
-      "title": "2027 지니(GEENIE) 전국투어 콘서트 - 대구",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017962",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017962_p.gif",
-      "venue": "대구 아양 아트센터",
-      "region": "대구",
-      "genre": "콘서트",
-      "showDates": "2027-02-27",
-      "exclusive": false,
-      "cast": "출연진 : 지니(신성우, 015B장호일, KOZ김영석)<br>게스트 : 협의 중",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-28T15:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
       "id": "melon:13540",
       "source": "melon",
       "title": "QUARTER MUSIC OMNIBUS CONCERT: QUANTUM 2027",
@@ -189,6 +167,50 @@
         }
       ],
       "firstSeen": "2026-12-23T21:31:38.455Z"
+    },
+    {
+      "id": "melon:13557",
+      "source": "melon",
+      "title": "용환(YONGHWAN) HAPPY NEW YEAR 단독콘서트 - 서울",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13557",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261228112734bbe755e2-5375-4c03-a475-a081cb774bc3.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-28T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-28T09:41:36.605Z"
+    },
+    {
+      "id": "melon:13558",
+      "source": "melon",
+      "title": "용환(YONGHWAN) HAPPY NEW YEAR 단독콘서트 - 부산",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13558",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281132382001088a-e957-498e-8b42-ad4397f47c96.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-28T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-28T09:41:36.605Z"
     },
     {
       "id": "melon:13551",
@@ -487,6 +509,28 @@
       "firstSeen": "2026-12-22T08:47:17.270Z"
     },
     {
+      "id": "nol:16287",
+      "source": "nol",
+      "title": "자우림 공식 팬클럽 [러브공작단] 제 4기 단원 모집 공고",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018076",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018076_p.gif",
+      "venue": null,
+      "region": "서울",
+      "genre": "콘서트 - 팬클럽",
+      "showDates": "2026-12-30 ~ 2027-01-31",
+      "exclusive": true,
+      "cast": "자우림",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-30T15:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-28T09:41:36.605Z"
+    },
+    {
       "id": "melon:13546",
       "source": "melon",
       "title": "먼데이프로젝트 시즌10 LUCKY [달담 X 다양성]",
@@ -600,6 +644,28 @@
         }
       ],
       "firstSeen": "2026-12-28T01:39:29.276Z"
+    },
+    {
+      "id": "nol:16279",
+      "source": "nol",
+      "title": "2027 김수희 전국투어 콘서트 : 우리 다시, 김수희 - 전주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018090",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018090_p.gif",
+      "venue": "덕진예술회관",
+      "region": "전북",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-02-14",
+      "exclusive": false,
+      "cast": "출연 : 김수희",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-31T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-28T09:41:36.605Z"
     },
     {
       "id": "nol:16246",
