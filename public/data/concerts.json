@@ -1,173 +1,20 @@
 {
-  "updatedAt": "2026-12-28T09:41:36.605Z",
+  "updatedAt": "2026-12-28T20:45:38.543Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 13,
-      "checkedAt": "2026-12-28T09:41:36.605Z"
+      "count": 11,
+      "checkedAt": "2026-12-28T20:45:38.543Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 33,
-      "checkedAt": "2026-12-28T09:41:36.605Z"
+      "checkedAt": "2026-12-28T09:41:36.605Z",
+      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
     }
   },
   "items": [
-    {
-      "id": "melon:13549",
-      "source": "melon",
-      "title": "19금 홍콩쇼 (홍대콩트쇼)",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13549",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261224095717fca6b2da-107a-4a8a-86e1-f2c070a68b27.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T09:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13548",
-      "source": "melon",
-      "title": "관객과의전쟁",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13548",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261224095844d8542327-aa73-4efb-8306-32307c0527bf.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T09:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13547",
-      "source": "melon",
-      "title": "코미디게임",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13547",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122409581742b867b7-8cb6-482e-9898-fb0d804cc394.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T09:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13550",
-      "source": "melon",
-      "title": "코쿤쇼 (KOKOON SHOW)",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13550",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122409575162e0cf95-afcc-4c9e-be8d-ef38c6443403.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T09:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13556",
-      "source": "melon",
-      "title": "연극 〈게임의 법칙〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13556",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261224134108a86dfd58-6803-4d68-94a0-f016c054a0e5.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-28T01:39:29.276Z"
-    },
-    {
-      "id": "melon:13552",
-      "source": "melon",
-      "title": "김민준 정규 1집 〈Everything Life Holds〉 쇼케이스",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13552",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122321072874b97f1a-c376-4c84-a7db-71c4b88b419a.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T21:28:23.487Z"
-    },
-    {
-      "id": "melon:13540",
-      "source": "melon",
-      "title": "QUARTER MUSIC OMNIBUS CONCERT: QUANTUM 2027",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13540",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261222125647c8d2c76e-77be-4286-b31a-7eb94155c45d.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T17:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T21:31:38.455Z"
-    },
     {
       "id": "melon:13557",
       "source": "melon",
@@ -233,50 +80,6 @@
         }
       ],
       "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "nol:16275",
-      "source": "nol",
-      "title": "2027 하절기 FANMEETING in SEOUL ［ENCORE:끝나지 않은 여름］",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018025",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018025_p.gif",
-      "venue": "NOL 씨어터 합정 동양생명홀",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-30",
-      "exclusive": true,
-      "cast": "출연진: 성인호, 김도민",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-28T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "nol:16248",
-      "source": "nol",
-      "title": "이승환 콘서트 〈눈물의 역사〉-서울",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017873",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017873_p.gif",
-      "venue": "블루스퀘어 우리WON뱅킹홀",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-02-27 ~ 2027-03-01",
-      "exclusive": false,
-      "cast": "이승환",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-28T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T02:12:04.646Z"
     },
     {
       "id": "melon:13543",
