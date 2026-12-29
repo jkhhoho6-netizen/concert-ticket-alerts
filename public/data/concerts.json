@@ -1,107 +1,19 @@
 {
-  "updatedAt": "2026-12-29T03:37:50.338Z",
+  "updatedAt": "2026-12-29T12:21:44.179Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 12,
-      "checkedAt": "2026-12-29T03:37:50.338Z"
+      "count": 11,
+      "checkedAt": "2026-12-29T12:21:44.179Z"
     },
     "melon": {
       "ok": true,
-      "count": 27,
-      "checkedAt": "2026-12-29T03:37:50.338Z"
+      "count": 29,
+      "checkedAt": "2026-12-29T12:21:44.179Z"
     }
   },
   "items": [
-    {
-      "id": "nol:16266",
-      "source": "nol",
-      "title": "2027 김경호 전국투어 콘서트 : 발라드를 위한 時 - 성남",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018048",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018048_p.gif",
-      "venue": "성남아트리움 대극장",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-03-13",
-      "exclusive": false,
-      "cast": "김경호",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-29T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "nol:16267",
-      "source": "nol",
-      "title": "2027 김종서 전국투어 콘서트 : 모두의 김종서 - 성남",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018040",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018040_p.gif",
-      "venue": "성남아트리움 대극장",
-      "region": "경기",
-      "genre": "콘서트",
-      "showDates": "2027-03-14",
-      "exclusive": false,
-      "cast": "김종서",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-29T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "nol:16276",
-      "source": "nol",
-      "title": "2027 이천문화재단 윤민수x린 콘서트 - 이천",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018081",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018081_p.gif",
-      "venue": "이천아트홀 대공연장",
-      "region": "경기",
-      "genre": "콘서트 - 발라드",
-      "showDates": "2027-02-20",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-29T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "nol:16256",
-      "source": "nol",
-      "title": "김창옥 토크콘서트 시즌5 - 평택",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018057",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018057_p.gif",
-      "venue": "﻿평택아트센터 대공연장",
-      "region": "경기",
-      "genre": "콘서트 - 토크/강연",
-      "showDates": "2027-02-28",
-      "exclusive": false,
-      "cast": "﻿김창옥",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-29T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T09:02:54.710Z"
-    },
     {
       "id": "melon:13559",
       "source": "melon",
@@ -145,60 +57,6 @@
         }
       ],
       "firstSeen": "2026-12-22T21:53:44.231Z"
-    },
-    {
-      "id": "nol:16252",
-      "source": "nol",
-      "title": "[Play＆Stay]2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL+Hotels",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017756",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017756_p.gif",
-      "venue": "고려대학교 화정체육관",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-02-05 ~ 2027-02-07",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-29T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T09:02:54.710Z"
-    },
-    {
-      "id": "melon:13505",
-      "source": "melon",
-      "title": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13505",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612231359393c5d478c-cf9c-4270-8679-a235cb6829d7.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "선예매",
-          "at": "2026-12-29T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-16T22:09:37.943Z"
     },
     {
       "id": "melon:13533",
@@ -265,6 +123,60 @@
         }
       ],
       "firstSeen": "2026-12-28T09:41:36.605Z"
+    },
+    {
+      "id": "nol:16252",
+      "source": "nol",
+      "title": "[Play＆Stay]2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL+Hotels",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26017756",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017756_p.gif",
+      "venue": "고려대학교 화정체육관",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-02-05 ~ 2027-02-07",
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "팬클럽 선예매",
+          "at": "2026-12-29T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "일반예매",
+          "at": "2026-12-30T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-23T09:02:54.710Z"
+    },
+    {
+      "id": "melon:13505",
+      "source": "melon",
+      "title": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13505",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612231359393c5d478c-cf9c-4270-8679-a235cb6829d7.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": false,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매",
+          "at": "2026-12-29T20:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-30T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-16T22:09:37.943Z"
     },
     {
       "id": "melon:13546",
@@ -448,6 +360,28 @@
       "firstSeen": "2026-12-29T03:37:50.338Z"
     },
     {
+      "id": "melon:13566",
+      "source": "melon",
+      "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261228164256718fb5ce-5db3-44cd-9b99-591c182e8358.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-31T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T12:21:44.179Z"
+    },
+    {
       "id": "nol:16246",
       "source": "nol",
       "title": "SSCC2027 (SORAN SORANeR Conference Concert)",
@@ -475,7 +409,7 @@
       "title": "KESSOKUBAND ASIA TOUR 2027 “To Asia.” 추가 좌석",
       "round": null,
       "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13561",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281529488996a6fe-fb27-4405-a278-e1c153e5dd36.png/melon/resize/160x225/strip/true",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261229175718b8ce724e-a466-4f31-bec2-a4581e141cca.png/melon/resize/160x225/strip/true",
       "venue": null,
       "region": null,
       "genre": null,
@@ -490,6 +424,50 @@
         }
       ],
       "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
+      "id": "nol:16298",
+      "source": "nol",
+      "title": "78LIVE - 우수현",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018184",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018184_p.gif",
+      "venue": "엠피엠지 2층 LOUNGE M.",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-01-05",
+      "exclusive": true,
+      "cast": "우수현",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-05T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T12:21:44.179Z"
+    },
+    {
+      "id": "nol:16297",
+      "source": "nol",
+      "title": "민트페스타 vol.90",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018193",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018193_p.gif",
+      "venue": "KT&G 상상마당 홍대 라이브홀",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-02-21",
+      "exclusive": true,
+      "cast": "로시(Rothy), 볼빨간사춘기, 임지우(imzoo)",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-05T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T12:21:44.179Z"
     },
     {
       "id": "melon:13553",
@@ -517,6 +495,50 @@
         }
       ],
       "firstSeen": "2026-12-24T21:28:23.487Z"
+    },
+    {
+      "id": "nol:16296",
+      "source": "nol",
+      "title": "Lacuna (라쿠나) 단독 콘서트 'dream:anemoia'",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018187",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018187_p.gif",
+      "venue": "YES24 LIVE HALL",
+      "region": "서울",
+      "genre": "콘서트",
+      "showDates": "2027-02-27 ~ 2027-02-28",
+      "exclusive": false,
+      "cast": "Lacuna (라쿠나)",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-05T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T12:21:44.179Z"
+    },
+    {
+      "id": "melon:13567",
+      "source": "melon",
+      "title": "TONE STUDIO LIVE 〈우륵과 풍각쟁이들〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13567",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612282057487c7399b8-bf85-4c74-a1e8-8dde885c048b.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-05T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T12:21:44.179Z"
     },
     {
       "id": "melon:13563",
