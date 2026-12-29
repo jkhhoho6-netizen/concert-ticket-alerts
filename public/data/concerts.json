@@ -1,108 +1,19 @@
 {
-  "updatedAt": "2026-12-28T20:45:38.543Z",
+  "updatedAt": "2026-12-29T03:37:50.338Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 11,
-      "checkedAt": "2026-12-28T20:45:38.543Z"
+      "count": 12,
+      "checkedAt": "2026-12-29T03:37:50.338Z"
     },
     "melon": {
-      "ok": false,
-      "count": 33,
-      "checkedAt": "2026-12-28T09:41:36.605Z",
-      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
+      "ok": true,
+      "count": 27,
+      "checkedAt": "2026-12-29T03:37:50.338Z"
     }
   },
   "items": [
-    {
-      "id": "melon:13557",
-      "source": "melon",
-      "title": "용환(YONGHWAN) HAPPY NEW YEAR 단독콘서트 - 서울",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13557",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261228112734bbe755e2-5375-4c03-a475-a081cb774bc3.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-28T09:41:36.605Z"
-    },
-    {
-      "id": "melon:13558",
-      "source": "melon",
-      "title": "용환(YONGHWAN) HAPPY NEW YEAR 단독콘서트 - 부산",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13558",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281132382001088a-e957-498e-8b42-ad4397f47c96.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T19:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-28T09:41:36.605Z"
-    },
-    {
-      "id": "melon:13551",
-      "source": "melon",
-      "title": "2027 에픽하이 콘서트 추가",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13551",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122414054158e25886-2232-41f3-a4ff-0524d47e69e6.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13543",
-      "source": "melon",
-      "title": "KOLLECTIVE, SEOUL 2027 추가회차",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13543",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261223181505939c2222-b0e4-4ad4-a6f1-2fd6030aa031.jpg/melon/resize/160x225/strip/true",
-      "venue": "올림픽공원 올림픽홀",
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-28T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
     {
       "id": "nol:16266",
       "source": "nol",
@@ -192,6 +103,28 @@
       "firstSeen": "2026-12-23T09:02:54.710Z"
     },
     {
+      "id": "melon:13559",
+      "source": "melon",
+      "title": "컬러풀 스테이지 #26 아저미, E:ON (이온), 오아베",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13559",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281020010bdc08f2-611f-41de-9e65-8f4824737182.png/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-29T19:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
       "id": "melon:13534",
       "source": "melon",
       "title": "ORORA〈On My Way (Extended)〉LP 발매 기념 음감회 & 어쿠스틱 라이브",
@@ -224,7 +157,7 @@
       "region": "서울",
       "genre": "콘서트",
       "showDates": "2027-02-05 ~ 2027-02-07",
-      "exclusive": true,
+      "exclusive": false,
       "cast": null,
       "opens": [
         {
@@ -422,6 +355,28 @@
       "firstSeen": "2026-12-23T21:31:38.455Z"
     },
     {
+      "id": "melon:13560",
+      "source": "melon",
+      "title": "V : WAVE [ 브이 : 웨이브 ] 1st Virtual & Sub culture after Party",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13560",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281137230aa42393-dd48-451b-bfcc-07eda1fc2ece.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-30T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
       "id": "nol:16277",
       "source": "nol",
       "title": "지브리 재즈나잇",
@@ -471,6 +426,28 @@
       "firstSeen": "2026-12-28T09:41:36.605Z"
     },
     {
+      "id": "nol:16289",
+      "source": "nol",
+      "title": "2027 김정민 전국투어 : 정민이형 콘서트 - 전주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018104",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018104_p.gif",
+      "venue": "덕진예술회관",
+      "region": "전북",
+      "genre": "콘서트 - Rock/메탈",
+      "showDates": "2027-02-14",
+      "exclusive": false,
+      "cast": "출연 : 김정민 ",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-31T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
       "id": "nol:16246",
       "source": "nol",
       "title": "SSCC2027 (SORAN SORANeR Conference Concert)",
@@ -491,6 +468,28 @@
         }
       ],
       "firstSeen": "2026-12-22T16:39:42.192Z"
+    },
+    {
+      "id": "melon:13561",
+      "source": "melon",
+      "title": "KESSOKUBAND ASIA TOUR 2027 “To Asia.” 추가 좌석",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13561",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281529488996a6fe-fb27-4405-a278-e1c153e5dd36.png/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-04T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T03:37:50.338Z"
     },
     {
       "id": "melon:13553",
@@ -518,6 +517,50 @@
         }
       ],
       "firstSeen": "2026-12-24T21:28:23.487Z"
+    },
+    {
+      "id": "melon:13563",
+      "source": "melon",
+      "title": "먼데이프로젝트 시즌10 : 에로틱웜즈익스히비션 단독 콘서트 [Worms’ Race]",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13563",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261228145702c5a9b804-d04f-4206-9638-e4ebca28e082.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-06T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
+      "id": "melon:13564",
+      "source": "melon",
+      "title": "먼데이프로젝트 시즌10 [FLEET 단독 콘서트 : Now here! 마리너 공개 모집]",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13564",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122815423992eda9cb-c940-4f90-90eb-15e648f45e21.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-06T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-29T03:37:50.338Z"
     },
     {
       "id": "melon:12915",
