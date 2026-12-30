@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T01:33:25.452Z",
+  "updatedAt": "2026-12-30T08:36:43.616Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 11,
-      "checkedAt": "2026-12-30T01:33:25.452Z"
+      "count": 10,
+      "checkedAt": "2026-12-30T08:36:43.616Z"
     },
     "melon": {
       "ok": true,
-      "count": 26,
-      "checkedAt": "2026-12-30T01:33:25.452Z"
+      "count": 31,
+      "checkedAt": "2026-12-30T08:36:43.616Z"
     }
   },
   "items": [
@@ -35,50 +35,6 @@
         }
       ],
       "firstSeen": "2026-12-30T01:33:25.452Z"
-    },
-    {
-      "id": "nol:16233",
-      "source": "nol",
-      "title": "2027 진성 단독 토크콘서트 ＂진성쑈＂-안성",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017948",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017948_p.gif",
-      "venue": "안성맞춤홀 대공연장",
-      "region": "경기",
-      "genre": "콘서트 - 포크/트로트",
-      "showDates": "2027-02-13",
-      "exclusive": false,
-      "cast": "출연가수:진성<br>특별 게스트: 오유진",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-30T13:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-22T08:47:17.270Z"
-    },
-    {
-      "id": "nol:16287",
-      "source": "nol",
-      "title": "자우림 공식 팬클럽 [러브공작단] 제 4기 단원 모집 공고",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018076",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018076_p.gif",
-      "venue": null,
-      "region": "서울",
-      "genre": "콘서트 - 팬클럽",
-      "showDates": "2026-12-30 ~ 2027-01-31",
-      "exclusive": true,
-      "cast": "자우림",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-30T15:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-28T09:41:36.605Z"
     },
     {
       "id": "nol:16252",
@@ -237,6 +193,11 @@
           "timeKnown": true
         },
         {
+          "label": "TOPING 선예매",
+          "at": "2026-12-31T09:00:00+09:00",
+          "timeKnown": true
+        },
+        {
           "label": "일반예매",
           "at": "2026-12-31T11:00:00+09:00",
           "timeKnown": true
@@ -309,6 +270,28 @@
         }
       ],
       "firstSeen": "2026-12-29T12:21:44.179Z"
+    },
+    {
+      "id": "nol:16305",
+      "source": "nol",
+      "title": "2027 김경호 전국투어 콘서트 : MONSTER - 부산",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018203",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018203_p.gif",
+      "venue": "영화의전당 하늘연극장",
+      "region": "경남",
+      "genre": "콘서트 - Rock/메탈",
+      "showDates": "2027-02-13",
+      "exclusive": false,
+      "cast": "출연 : 김경호",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-04T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
     },
     {
       "id": "nol:16246",
@@ -470,6 +453,50 @@
       "firstSeen": "2026-12-29T12:21:44.179Z"
     },
     {
+      "id": "nol:16302",
+      "source": "nol",
+      "title": "2027 강진 단독 토크콘서트 ＂강진쑈＂-안산",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018216",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018216_p.gif",
+      "venue": "안산문화예술의전당 해돋이극장",
+      "region": "경기",
+      "genre": "콘서트 - 포크/트로트",
+      "showDates": "2027-02-27",
+      "exclusive": false,
+      "cast": "출연가수:강진<br>특별 게스트: 양지은<br>",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-06T13:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
+      "id": "melon:13575",
+      "source": "melon",
+      "title": "셔터찬스",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13575",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612291005154f28199a-27d0-4775-9408-347aefae6cc3.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-06T17:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
       "id": "melon:13563",
       "source": "melon",
       "title": "먼데이프로젝트 시즌10 : 에로틱웜즈익스히비션 단독 콘서트 [Worms’ Race]",
@@ -512,6 +539,99 @@
         }
       ],
       "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
+      "id": "melon:13574",
+      "source": "melon",
+      "title": "숲세권 라이브 : 베리 단독 공연 〈Statis〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13574",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612291144252c3591aa-8f7f-40f0-a31b-5b75df095a76.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-06T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
+      "id": "melon:13571",
+      "source": "melon",
+      "title": "먼데이프로젝트 시즌10 : Try Again 〈nib.archive 단독 콘서트〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13571",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261230090043492843bb-046a-4433-a424-0d65bb97e0bf.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-07T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
+      "id": "melon:13573",
+      "source": "melon",
+      "title": "너불 재롱잔치",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13573",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612291138080a554dad-532b-4188-af34-3a832e5e4495.png/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "선예매",
+          "at": "2027-01-08T16:00:00+09:00",
+          "timeKnown": true
+        },
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-14T16:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
+      "id": "melon:13572",
+      "source": "melon",
+      "title": "먼데이프로젝트 시즌10 : Our Universe 〈아이우에오 단독 콘서트〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13572",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612300901153588d4dc-38f0-4580-971d-a4bae85da21f.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-08T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
     },
     {
       "id": "melon:12915",
@@ -578,33 +698,6 @@
         }
       ],
       "firstSeen": "2026-10-19T08:51:52.912Z"
-    },
-    {
-      "id": "nol:16176",
-      "source": "nol",
-      "title": "ALPHA DRIVE ONE 1ST ANNIVERSARY 〈ALLYZ BASECAMP〉",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017699",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017699_p.gif",
-      "venue": "코엑스아티움 우리은행홀",
-      "region": "서울",
-      "genre": "콘서트 - 팬미팅",
-      "showDates": "2027-01-17",
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-21T19:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "9999-12-31T23:59:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-15T05:37:47.708Z"
     }
   ]
 }
