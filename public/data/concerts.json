@@ -1,178 +1,19 @@
 {
-  "updatedAt": "2026-12-30T08:36:43.616Z",
+  "updatedAt": "2026-12-30T16:31:44.512Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 10,
-      "checkedAt": "2026-12-30T08:36:43.616Z"
+      "count": 9,
+      "checkedAt": "2026-12-30T16:31:44.512Z"
     },
     "melon": {
       "ok": true,
-      "count": 31,
-      "checkedAt": "2026-12-30T08:36:43.616Z"
+      "count": 27,
+      "checkedAt": "2026-12-30T16:31:44.512Z"
     }
   },
   "items": [
-    {
-      "id": "melon:13570",
-      "source": "melon",
-      "title": "킹콩페스티벌 인 춘천 (KINGKONG FESTIVAL in CHUNCHEON)",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13570",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261229114902cb43be9a-8acb-4cf8-8d18-7b620151c4c0.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T12:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-30T01:33:25.452Z"
-    },
-    {
-      "id": "nol:16252",
-      "source": "nol",
-      "title": "[Play＆Stay]2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL+Hotels",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26017756",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017756_p.gif",
-      "venue": "고려대학교 화정체육관",
-      "region": "서울",
-      "genre": "콘서트",
-      "showDates": "2027-02-05 ~ 2027-02-07",
-      "exclusive": false,
-      "cast": null,
-      "opens": [
-        {
-          "label": "팬클럽 선예매",
-          "at": "2026-12-29T20:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T09:02:54.710Z"
-    },
-    {
-      "id": "melon:13546",
-      "source": "melon",
-      "title": "먼데이프로젝트 시즌10 LUCKY [달담 X 다양성]",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13546",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261224130839242afd1d-1fab-41f5-8ee4-e26bd14a0fc6.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-24T08:44:21.844Z"
-    },
-    {
-      "id": "melon:13537",
-      "source": "melon",
-      "title": "아나키 컬쳐 단독 콘서트 ‘ANARKI’ : 롤링 32주년 기념공연",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13537",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261222164055bcff3efa-53c7-4746-ab43-7c56562ce0ca.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T21:31:38.455Z"
-    },
-    {
-      "id": "melon:13536",
-      "source": "melon",
-      "title": "안희수 단독 콘서트 [미움이 이해에 닿기까지] – 부산",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13536",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261222132800878fdfad-42ed-404f-a5ef-b86c19dfaee2.png/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T21:31:38.455Z"
-    },
-    {
-      "id": "melon:13541",
-      "source": "melon",
-      "title": "CHOSNG LP Release Acoustic Live Concert [이를테면, 사랑 : Say, Love]",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13541",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122211402252adab4d-009b-44f4-bc38-fbadd2fdcba9.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-23T21:31:38.455Z"
-    },
-    {
-      "id": "melon:13560",
-      "source": "melon",
-      "title": "V : WAVE [ 브이 : 웨이브 ] 1st Virtual & Sub culture after Party",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13560",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612281137230aa42393-dd48-451b-bfcc-07eda1fc2ece.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-30T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-29T03:37:50.338Z"
-    },
     {
       "id": "nol:16277",
       "source": "nol",
@@ -250,6 +91,28 @@
       "firstSeen": "2026-12-29T03:37:50.338Z"
     },
     {
+      "id": "melon:13576",
+      "source": "melon",
+      "title": "브릭홀 기획시리즈 ‘비밀아지트’ Vol.1 X 딕펑스",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13576",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122914101994780998-15d3-4dba-a096-208ef87e2ced.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-31T14:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T16:31:44.512Z"
+    },
+    {
       "id": "melon:13566",
       "source": "melon",
       "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉",
@@ -314,6 +177,28 @@
         }
       ],
       "firstSeen": "2026-12-22T16:39:42.192Z"
+    },
+    {
+      "id": "melon:13577",
+      "source": "melon",
+      "title": "김사월 앵콜 엉엉콘",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13577",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612291640563605caf0-4f56-4a59-bfdc-cedc5630d304.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-04T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T16:31:44.512Z"
     },
     {
       "id": "melon:13561",
