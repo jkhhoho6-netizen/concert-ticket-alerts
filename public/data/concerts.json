@@ -1,19 +1,41 @@
 {
-  "updatedAt": "2026-12-29T20:25:53.326Z",
+  "updatedAt": "2026-12-30T01:33:25.452Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 11,
-      "checkedAt": "2026-12-29T20:25:53.326Z"
+      "checkedAt": "2026-12-30T01:33:25.452Z"
     },
     "melon": {
       "ok": true,
-      "count": 25,
-      "checkedAt": "2026-12-29T20:25:53.326Z"
+      "count": 26,
+      "checkedAt": "2026-12-30T01:33:25.452Z"
     }
   },
   "items": [
+    {
+      "id": "melon:13570",
+      "source": "melon",
+      "title": "킹콩페스티벌 인 춘천 (KINGKONG FESTIVAL in CHUNCHEON)",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13570",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261229114902cb43be9a-8acb-4cf8-8d18-7b620151c4c0.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-30T12:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T01:33:25.452Z"
+    },
     {
       "id": "nol:16233",
       "source": "nol",
