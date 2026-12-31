@@ -1,85 +1,19 @@
 {
-  "updatedAt": "2026-12-31T10:38:25.132Z",
+  "updatedAt": "2026-12-31T18:38:24.378Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 11,
-      "checkedAt": "2026-12-31T10:38:25.132Z"
+      "checkedAt": "2026-12-31T18:38:24.378Z"
     },
     "melon": {
       "ok": true,
-      "count": 29,
-      "checkedAt": "2026-12-31T10:38:25.132Z"
+      "count": 26,
+      "checkedAt": "2026-12-31T18:38:24.378Z"
     }
   },
   "items": [
-    {
-      "id": "melon:13576",
-      "source": "melon",
-      "title": "브릭홀 기획시리즈 ‘비밀아지트’ Vol.1 X 딕펑스",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13576",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026122914101994780998-15d3-4dba-a096-208ef87e2ced.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-31T14:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-30T16:31:44.512Z"
-    },
-    {
-      "id": "melon:13579",
-      "source": "melon",
-      "title": "불가마 싸운드 10주년 기념 공연 〈손 좀 잡아주세요〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13579",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612301026234fcf5701-b262-429c-a329-6786765ed6f8.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-31T18:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-31T03:01:40.300Z"
-    },
-    {
-      "id": "melon:13566",
-      "source": "melon",
-      "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261228164256718fb5ce-5db3-44cd-9b99-591c182e8358.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2026-12-31T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-29T12:21:44.179Z"
-    },
     {
       "id": "nol:16246",
       "source": "nol",
@@ -460,6 +394,28 @@
       "firstSeen": "2026-12-29T03:37:50.338Z"
     },
     {
+      "id": "melon:13574",
+      "source": "melon",
+      "title": "숲세권 라이브 : 베리 단독 공연 〈Statis〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13574",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612291144252c3591aa-8f7f-40f0-a31b-5b75df095a76.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-06T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
       "id": "melon:13581",
       "source": "melon",
       "title": "JAEHYUN CONCERT NO.001 : STEREO",
@@ -534,28 +490,6 @@
         }
       ],
       "firstSeen": "2026-12-30T08:36:43.616Z"
-    },
-    {
-      "id": "melon:13580",
-      "source": "melon",
-      "title": "먼데이프로젝트 시즌10 [먼데이필링 단독 콘서트 ‘MISFITS‘]",
-      "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13580",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026123013533711d24608-d77d-404c-96a8-94cd317cbcd2.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
-      "opens": [
-        {
-          "label": "티켓오픈",
-          "at": "2027-01-07T20:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-31T03:01:40.300Z"
     },
     {
       "id": "melon:13573",
