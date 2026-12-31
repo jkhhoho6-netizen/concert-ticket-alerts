@@ -1,96 +1,19 @@
 {
-  "updatedAt": "2026-12-30T22:26:29.860Z",
+  "updatedAt": "2026-12-31T03:01:40.300Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
-      "count": 9,
-      "checkedAt": "2026-12-30T22:26:29.860Z"
+      "count": 10,
+      "checkedAt": "2026-12-31T03:01:40.300Z"
     },
     "melon": {
-      "ok": false,
-      "count": 27,
-      "checkedAt": "2026-12-30T16:31:44.512Z",
-      "error": "HTTP 423 https://ticket.melon.com/csoon/ajax/listTicketOpen.htm"
+      "ok": true,
+      "count": 28,
+      "checkedAt": "2026-12-31T03:01:40.300Z"
     }
   },
   "items": [
-    {
-      "id": "nol:16277",
-      "source": "nol",
-      "title": "지브리 재즈나잇",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018055",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018055_p.gif",
-      "venue": "대극장 한강",
-      "region": "서울",
-      "genre": "콘서트 - 재즈/블루스",
-      "showDates": "2027-02-14",
-      "exclusive": true,
-      "cast": "시네마틱 재즈 오케스트라",
-      "opens": [
-        {
-          "label": "toping선예매",
-          "at": "2026-12-31T09:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "TOPING 선예매",
-          "at": "2026-12-31T09:00:00+09:00",
-          "timeKnown": true
-        },
-        {
-          "label": "일반예매",
-          "at": "2026-12-31T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-28T01:39:29.276Z"
-    },
-    {
-      "id": "nol:16279",
-      "source": "nol",
-      "title": "2027 김수희 전국투어 콘서트 : 우리 다시, 김수희 - 전주",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018090",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018090_p.gif",
-      "venue": "덕진예술회관",
-      "region": "전북",
-      "genre": "콘서트 - 발라드",
-      "showDates": "2027-02-14",
-      "exclusive": false,
-      "cast": "출연 : 김수희",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-31T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-28T09:41:36.605Z"
-    },
-    {
-      "id": "nol:16289",
-      "source": "nol",
-      "title": "2027 김정민 전국투어 : 정민이형 콘서트 - 전주",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018104",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018104_p.gif",
-      "venue": "덕진예술회관",
-      "region": "전북",
-      "genre": "콘서트 - Rock/메탈",
-      "showDates": "2027-02-14",
-      "exclusive": false,
-      "cast": "출연 : 김정민 ",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-31T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-29T03:37:50.338Z"
-    },
     {
       "id": "melon:13576",
       "source": "melon",
@@ -114,6 +37,28 @@
       "firstSeen": "2026-12-30T16:31:44.512Z"
     },
     {
+      "id": "melon:13579",
+      "source": "melon",
+      "title": "불가마 싸운드 10주년 기념 공연 〈손 좀 잡아주세요〉",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13579",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612301026234fcf5701-b262-429c-a329-6786765ed6f8.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2026-12-31T18:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-31T03:01:40.300Z"
+    },
+    {
       "id": "melon:13566",
       "source": "melon",
       "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉",
@@ -134,28 +79,6 @@
         }
       ],
       "firstSeen": "2026-12-29T12:21:44.179Z"
-    },
-    {
-      "id": "nol:16305",
-      "source": "nol",
-      "title": "2027 김경호 전국투어 콘서트 : MONSTER - 부산",
-      "round": null,
-      "url": "https://nol.yanolja.com/ticket/products/26018203",
-      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018203_p.gif",
-      "venue": "영화의전당 하늘연극장",
-      "region": "경남",
-      "genre": "콘서트 - Rock/메탈",
-      "showDates": "2027-02-13",
-      "exclusive": false,
-      "cast": "출연 : 김경호",
-      "opens": [
-        {
-          "label": "일반예매",
-          "at": "2027-01-04T11:00:00+09:00",
-          "timeKnown": true
-        }
-      ],
-      "firstSeen": "2026-12-30T08:36:43.616Z"
     },
     {
       "id": "nol:16246",
@@ -222,6 +145,50 @@
         }
       ],
       "firstSeen": "2026-12-29T03:37:50.338Z"
+    },
+    {
+      "id": "nol:16312",
+      "source": "nol",
+      "title": "2027 변진섭 전국투어 콘서트 변천사 시즌 2.7 : 타임머신-청주",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018244",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018244_p.gif",
+      "venue": "에덴아트홀",
+      "region": "충북",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-03-14",
+      "exclusive": false,
+      "cast": "출연아티스트: 변진섭<br>제작: (주)좋은콘서트",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-05T09:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-31T03:01:40.300Z"
+    },
+    {
+      "id": "nol:16305",
+      "source": "nol",
+      "title": "2027 김경호 전국투어 콘서트 : MONSTER - 부산",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018203",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018203_p.gif",
+      "venue": "영화의전당 하늘연극장",
+      "region": "경남",
+      "genre": "콘서트 - Rock/메탈",
+      "showDates": "2027-02-13",
+      "exclusive": false,
+      "cast": "출연 : 김경호",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-05T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-30T08:36:43.616Z"
     },
     {
       "id": "nol:16298",
@@ -339,6 +306,50 @@
       "firstSeen": "2026-12-29T12:21:44.179Z"
     },
     {
+      "id": "nol:16314",
+      "source": "nol",
+      "title": "2027 변진섭 전국투어 콘서트 : 변천사 시즌 2.7 : 타임머신 - 부산 앵콜",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018246",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018246_p.gif",
+      "venue": "부산영화의전당 하늘연극장",
+      "region": "부산",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-02-14",
+      "exclusive": false,
+      "cast": "- 출연 : 변진섭",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-06T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-31T03:01:40.300Z"
+    },
+    {
+      "id": "nol:16313",
+      "source": "nol",
+      "title": "THE GREATEST: 전율 소향 X 김기태 - 부산",
+      "round": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018247",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018247_p.gif",
+      "venue": "부산영화의전당 하늘연극장",
+      "region": "부산",
+      "genre": "콘서트 - 발라드",
+      "showDates": "2027-02-12",
+      "exclusive": false,
+      "cast": "- 출연 : 소향, 김기태 ",
+      "opens": [
+        {
+          "label": "일반예매",
+          "at": "2027-01-06T11:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-31T03:01:40.300Z"
+    },
+    {
       "id": "nol:16302",
       "source": "nol",
       "title": "2027 강진 단독 토크콘서트 ＂강진쑈＂-안산",
@@ -427,26 +438,26 @@
       "firstSeen": "2026-12-29T03:37:50.338Z"
     },
     {
-      "id": "melon:13574",
-      "source": "melon",
-      "title": "숲세권 라이브 : 베리 단독 공연 〈Statis〉",
+      "id": "nol:16310",
+      "source": "nol",
+      "title": "LOUD BRIDGE Vol.9",
       "round": null,
-      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13574",
-      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612291144252c3591aa-8f7f-40f0-a31b-5b75df095a76.jpg/melon/resize/160x225/strip/true",
-      "venue": null,
-      "region": null,
-      "genre": null,
-      "showDates": null,
-      "exclusive": true,
-      "cast": null,
+      "url": "https://nol.yanolja.com/ticket/products/26018240",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018240_p.gif",
+      "venue": "홍대 BENDER",
+      "region": "서울",
+      "genre": "콘서트 - Rock/메탈",
+      "showDates": "2027-02-20",
+      "exclusive": false,
+      "cast": "GUMX, BackDrop Cinderella, ADAM at ",
       "opens": [
         {
-          "label": "티켓오픈",
-          "at": "2027-01-06T20:00:00+09:00",
+          "label": "일반예매",
+          "at": "2027-01-07T12:00:00+09:00",
           "timeKnown": true
         }
       ],
-      "firstSeen": "2026-12-30T08:36:43.616Z"
+      "firstSeen": "2026-12-31T03:01:40.300Z"
     },
     {
       "id": "melon:13571",
@@ -469,6 +480,28 @@
         }
       ],
       "firstSeen": "2026-12-30T08:36:43.616Z"
+    },
+    {
+      "id": "melon:13580",
+      "source": "melon",
+      "title": "먼데이프로젝트 시즌10 [먼데이필링 단독 콘서트 ‘MISFITS‘]",
+      "round": null,
+      "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13580",
+      "poster": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/2026123013533711d24608-d77d-404c-96a8-94cd317cbcd2.jpg/melon/resize/160x225/strip/true",
+      "venue": null,
+      "region": null,
+      "genre": null,
+      "showDates": null,
+      "exclusive": true,
+      "cast": null,
+      "opens": [
+        {
+          "label": "티켓오픈",
+          "at": "2027-01-07T20:00:00+09:00",
+          "timeKnown": true
+        }
+      ],
+      "firstSeen": "2026-12-31T03:01:40.300Z"
     },
     {
       "id": "melon:13573",
