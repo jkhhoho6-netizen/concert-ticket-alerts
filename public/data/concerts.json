@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2027-01-02T02:54:14.050Z",
+  "updatedAt": "2027-01-02T10:12:25.039Z",
   "seededAt": "2026-10-19T08:53:50.686Z",
   "sources": {
     "nol": {
       "ok": true,
       "count": 11,
-      "checkedAt": "2027-01-02T02:54:14.050Z"
+      "checkedAt": "2027-01-02T10:12:25.039Z"
     },
     "melon": {
-      "ok": true,
+      "ok": false,
       "count": 26,
-      "checkedAt": "2027-01-02T02:54:14.050Z"
+      "checkedAt": "2027-01-02T02:54:14.050Z",
+      "error": "fetch failed"
     }
   },
   "items": [
